@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_tool_feature_items",
+  "info": {
+    "displayName": "Feature Item",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "use_value": {
+      "type": "text",
+      "required": true
+    },
+    "scenario": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

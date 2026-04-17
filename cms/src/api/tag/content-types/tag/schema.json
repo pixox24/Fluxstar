@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tags",
+  "info": {
+    "singularName": "tag",
+    "pluralName": "tags",
+    "displayName": "Tag",
+    "description": "导航站工具标签"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "tag_type": {
+      "type": "enumeration",
+      "enum": [
+        "use_case",
+        "target_user",
+        "feature",
+        "platform",
+        "pricing",
+        "other"
+      ],
+      "default": "other"
+    },
+    "sort_order": {
+      "type": "integer",
+      "default": 0
+    },
+    "tools": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::tool.tool",
+      "mappedBy": "tags"
+    }
+  }
+}

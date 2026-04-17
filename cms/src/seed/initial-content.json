@@ -1,0 +1,3855 @@
+{
+  "categories": [
+    {
+      "slug": "ai-chat",
+      "name": "AI 对话助手",
+      "shortLabel": "对话",
+      "intro": "适合问答、总结、头脑风暴和通用生产力场景的 AI 助手。",
+      "seoTitle": "AI 对话助手导航，精选中文好用的 AI 聊天工具",
+      "seoDescription": "收录适合中文问答、写作辅助和任务处理的 AI 对话助手，快速比较不同模型与工具定位。",
+      "descriptionLines": [
+        "适合内容工作者、团队成员和个人用户。",
+        "优先覆盖日常高频的问答与效率场景。"
+      ]
+    },
+    {
+      "slug": "ai-writing",
+      "name": "AI 写作工具",
+      "shortLabel": "写作",
+      "intro": "适合文案生成、文章改写、总结提炼和 SEO 内容生产的 AI 工具。",
+      "seoTitle": "AI 写作工具导航，中文写作与内容生成工具合集",
+      "seoDescription": "发现适合写作、改写、内容策划和 SEO 生产的 AI 写作工具，帮助你更快完成内容工作流。",
+      "descriptionLines": [
+        "更适合内容运营、编辑、市场人员。",
+        "重点看写作速度、可控性和中文体验。"
+      ]
+    },
+    {
+      "slug": "ai-image",
+      "name": "AI 绘图工具",
+      "shortLabel": "绘图",
+      "intro": "适合海报、插画、封面、品牌视觉与素材生成的 AI 绘图平台。",
+      "seoTitle": "AI 绘图工具导航，中文好用的 AI 生图产品",
+      "seoDescription": "对比主流 AI 绘图工具的出图质量、风格控制、中文支持与适用场景，快速找到合适方案。",
+      "descriptionLines": [
+        "适合设计师、自媒体和电商团队。",
+        "优先关注风格控制、中文理解和商业素材输出。"
+      ]
+    },
+    {
+      "slug": "ai-video",
+      "name": "AI 视频工具",
+      "shortLabel": "视频",
+      "intro": "适合文生视频、短片生成、镜头预演和视频创意演示的 AI 产品。",
+      "seoTitle": "AI 视频工具导航，文生视频与创意视频生成平台",
+      "seoDescription": "收录 AI 视频生成工具，帮助你比较时长、分辨率、镜头控制和适用业务场景。",
+      "descriptionLines": [
+        "适合内容团队、品牌团队和视频创作者。",
+        "重点评估成片质量、镜头感和生成速度。"
+      ]
+    },
+    {
+      "slug": "ai-office",
+      "name": "AI 办公 / PPT",
+      "shortLabel": "办公",
+      "intro": "适合做演示文稿、知识整理、会议纪要和办公协作的 AI 工具。",
+      "seoTitle": "AI 办公与 PPT 工具导航，提升团队产出效率",
+      "seoDescription": "聚合适合做 PPT、总结会议、梳理资料和团队协作的 AI 办公产品，帮助提升日常产出效率。",
+      "descriptionLines": [
+        "适合团队协作、销售、咨询和职场用户。",
+        "优先关注模板能力、协作体验和中文支持。"
+      ]
+    },
+    {
+      "slug": "ai-code",
+      "name": "AI 编程工具",
+      "shortLabel": "编程",
+      "intro": "适合代码补全、项目理解、重构、测试和开发效率提升的 AI 编程工具。",
+      "seoTitle": "AI 编程工具导航，开发者常用 AI Coding 产品",
+      "seoDescription": "发现适合编码、调试、补全和项目理解的 AI 编程工具，对比不同产品的定位与使用场景。",
+      "descriptionLines": [
+        "适合开发者、技术团队和独立开发者。",
+        "重点看代码理解、上下文能力与编辑器集成。"
+      ]
+    },
+    {
+      "slug": "ai-research",
+      "name": "AI 搜索 / 研究",
+      "shortLabel": "研究",
+      "intro": "适合知识搜索、资料汇总、论文研究和信息提炼的 AI 工具。",
+      "seoTitle": "AI 搜索与研究工具导航，查资料和做研究更高效",
+      "seoDescription": "收录适合搜索资料、研究主题、总结网页和整理知识的 AI 研究工具，支持中文用户快速筛选。",
+      "descriptionLines": [
+        "适合学生、研究者、分析师和咨询顾问。",
+        "重点比较检索能力、引用质量和总结速度。"
+      ]
+    },
+    {
+      "slug": "ai-audio",
+      "name": "AI 音频工具",
+      "shortLabel": "音频",
+      "intro": "适合音乐生成、语音创作、音频编辑和声音资产制作的 AI 工具。",
+      "seoTitle": "AI 音频工具导航，音乐生成与语音创作平台",
+      "seoDescription": "对比 AI 音频产品的音乐生成、声音风格、速度和适用场景，帮助你快速选型。",
+      "descriptionLines": [
+        "适合音乐创作者、播客团队和内容品牌。",
+        "优先关注音质、版权风险和创作门槛。"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "slug": "chatgpt",
+      "title": "ChatGPT",
+      "tagline": "适合通用问答、写作起草与多任务协作的 AI 助手",
+      "excerpt": "ChatGPT 适合需要快速问答、资料整理和日常任务处理的个人与团队。",
+      "description": [
+        "ChatGPT 是面向通用生产力场景的 AI 助手，覆盖问答、写作、资料整理与多模态交互。",
+        "它适合产品、运营、内容和个人用户快速获得可执行答案，也适合把零散任务沉淀成草稿、清单或行动项。",
+        "如果你需要一个上手门槛较低、能力覆盖面广的 AI 入口，ChatGPT 往往是最容易纳入日常工作流的选择之一。"
+      ],
+      "targetUsers": [
+        "产品经理",
+        "内容运营",
+        "独立创作者",
+        "个人用户"
+      ],
+      "coreFeatures": [
+        {
+          "title": "通用任务处理",
+          "description": "适合处理问答、总结、改写和常见工作文档草拟。",
+          "value": "把多个零散任务收敛到一个对话工作流里，减少工具切换。",
+          "scenario": "适合日常办公、内容起稿和方案讨论。"
+        },
+        {
+          "title": "多轮上下文对话",
+          "description": "可以围绕同一主题连续追问、补充条件和修正结果。",
+          "value": "让输出更贴近真实协作，而不是单次问答。",
+          "scenario": "适合做需求梳理、头脑风暴和多版本改稿。"
+        },
+        {
+          "title": "多模态交互",
+          "description": "支持结合图片、文件和文本一起处理任务。",
+          "value": "提升资料整理和复杂问题沟通效率。",
+          "scenario": "适合看截图、读文档和拆解复杂输入。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "内容起稿",
+          "description": "快速生成文章大纲、邮件、脚本草稿和提问清单。"
+        },
+        {
+          "title": "工作提效",
+          "description": "总结会议记录、整理材料和拆分待办事项。"
+        },
+        {
+          "title": "个人助理",
+          "description": "处理学习、旅行、搜索前准备等高频任务。"
+        }
+      ],
+      "pros": [
+        "通用性强",
+        "上手门槛低",
+        "适合多轮协作"
+      ],
+      "cons": [
+        "高峰期或高级能力依赖付费",
+        "部分结果仍需人工校验",
+        "强时效问题不应完全替代搜索"
+      ],
+      "pricingText": "提供免费入口，进阶模型和更高配额通常需要订阅。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android",
+        "桌面端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "ChatGPT 更适合什么场景？",
+          "answer": "更适合通用问答、内容起稿、资料整理和多轮协作任务。"
+        },
+        {
+          "question": "ChatGPT 适合中文团队吗？",
+          "answer": "适合，日常中文问答和写作场景已经比较顺手，但正式内容仍建议人工润色。"
+        },
+        {
+          "question": "ChatGPT 可以替代搜索引擎吗？",
+          "answer": "不建议完全替代。涉及时效、来源和引用时，仍应结合搜索或原始资料核验。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "claude",
+        "kimi",
+        "perplexity"
+      ],
+      "categorySlug": "ai-chat",
+      "tags": [
+        {
+          "name": "通用助手",
+          "slug": "general-assistant"
+        },
+        {
+          "name": "多轮对话",
+          "slug": "multi-turn-chat"
+        },
+        {
+          "name": "效率工具",
+          "slug": "productivity-tool"
+        }
+      ],
+      "websiteUrl": "https://chatgpt.com",
+      "recommendationWeight": 99,
+      "monthlyVisits": "210k",
+      "imageLabel": "ChatGPT",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=ChatGPT%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=ChatGPT%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=ChatGPT%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=ChatGPT%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "claude",
+      "title": "Claude",
+      "tagline": "适合深度问答、写作辅助与复杂任务拆解的 AI 助手",
+      "excerpt": "Claude 更适合长文本处理、结构化写作和需要上下文理解的工作场景。",
+      "description": [
+        "Claude 是一款偏重推理、长文本理解和内容组织的 AI 对话工具，适合需要连续思考和细致输出的工作流。",
+        "它更适合内容团队、产品经理、研究人员和需要频繁处理复杂资料的人群。对于中文写作、方案整理、会议纪要提炼和代码解释也比较友好。",
+        "如果你的需求是高质量改写、长文总结、策略梳理或复杂问题分步分析，它通常比泛泛的聊天工具更稳定。"
+      ],
+      "targetUsers": [
+        "内容运营",
+        "产品经理",
+        "研究人员",
+        "团队协作者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "长文本理解",
+          "description": "能处理篇幅较长的资料、会议纪要和复杂上下文。",
+          "value": "减少在多个窗口间来回切换的成本，适合做深入总结与抽取。",
+          "scenario": "适合读报告、整理需求文档、压缩长篇材料。"
+        },
+        {
+          "title": "结构化写作",
+          "description": "生成结构清晰的方案、提纲、摘要和对外文案。",
+          "value": "让输出更像可直接使用的工作文档，而不是原始草稿。",
+          "scenario": "适合写 PRD、邮件、汇报和内容提纲。"
+        },
+        {
+          "title": "复杂任务拆解",
+          "description": "对多步骤问题更擅长给出分阶段思路。",
+          "value": "帮助用户快速看清执行路径，而不是只给一个笼统答案。",
+          "scenario": "适合做项目规划、问题排查和策略梳理。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "内容团队",
+          "description": "用来写初稿、压缩长文、改写表达和整理专题方向。"
+        },
+        {
+          "title": "产品与运营",
+          "description": "用来整理需求、输出方案、做竞品对比和复盘。"
+        },
+        {
+          "title": "研究型工作",
+          "description": "用来阅读资料、提炼观点、生成摘要和搭建分析框架。"
+        }
+      ],
+      "pros": [
+        "长文本处理稳定",
+        "结构化输出质量高",
+        "适合中文内容工作流"
+      ],
+      "cons": [
+        "部分功能依赖联网或配额",
+        "并不主打实时搜索",
+        "做强时效信息时需要额外校验"
+      ],
+      "pricingText": "提供免费入口，高阶使用和更高额度通常需要付费计划。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web",
+        "桌面端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Claude 适合中文写作吗？",
+          "answer": "适合。它在长文改写、总结和结构化表达方面表现稳定。"
+        },
+        {
+          "question": "Claude 更适合什么场景？",
+          "answer": "更适合复杂问答、写作辅助、长文本整理和深度思考型任务。"
+        },
+        {
+          "question": "Claude 能替代搜索引擎吗？",
+          "answer": "不建议完全替代。时效性和引用需求较高时，仍要结合搜索工具使用。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "notion-ai",
+        "perplexity",
+        "cursor"
+      ],
+      "categorySlug": "ai-chat",
+      "tags": [
+        {
+          "name": "问答助手",
+          "slug": "qa-assistant"
+        },
+        {
+          "name": "长文本总结",
+          "slug": "long-text-summary"
+        },
+        {
+          "name": "方案写作",
+          "slug": "strategy-writing"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuB3S1-SZQXKwOEvNPb6c0LXf4iIX83CtIUUjwF6QM66SDkxvlRJ2Jn2VV0RfsRTwrJsql4c5VbpvZG2tLrvIS-o8SuVPetMXi5iJziHLEIk_VYSPsCvrFfYqCVIMI9n3kpvEreH0E-jQtdNOZdXCeuYSe-PjVz4BaepfMYqcBqvhbci2lv9_exsjmGVZmymUm2jFeteASH1QJOIDv3oDAMWEo0HxA_ufO41qWhstS_MwMbVhvTvRtHlMXtqbDRo31MUjYX7TpM2xZk"
+      ],
+      "websiteUrl": "https://claude.ai",
+      "recommendationWeight": 98,
+      "monthlyVisits": "95.1k",
+      "createdAt": "2026-04-15",
+      "updatedAt": "2026-04-16",
+      "isNew": true
+    },
+    {
+      "slug": "kimi",
+      "title": "Kimi",
+      "tagline": "适合中文长文阅读、资料整理与高频问答的 AI 助手",
+      "excerpt": "Kimi 更适合中文资料理解、长文本总结和日常工作中的快速问答。",
+      "description": [
+        "Kimi 是偏中文体验的通用 AI 助手，擅长处理长资料阅读、信息提炼和连续追问。",
+        "它比较适合中文内容团队、产品经理和学生用户，在阅读资料、总结重点和产出初稿方面效率较高。",
+        "如果你的日常工作以中文材料为主，希望先快速读懂资料再继续追问细节，Kimi 会比较顺手。"
+      ],
+      "targetUsers": [
+        "中文内容团队",
+        "学生",
+        "产品经理",
+        "研究助理"
+      ],
+      "coreFeatures": [
+        {
+          "title": "中文长文处理",
+          "description": "面对长材料时，能较快完成概括、提炼和结构化输出。",
+          "value": "减少手工阅读和摘要整理时间。",
+          "scenario": "适合读报告、整理会议纪要和压缩资料包。"
+        },
+        {
+          "title": "连续追问",
+          "description": "围绕同一主题追问细节时，保持上下文衔接比较自然。",
+          "value": "更适合把思路从粗到细逐步展开。",
+          "scenario": "适合需求梳理、方案讨论和答疑。"
+        },
+        {
+          "title": "中文表达友好",
+          "description": "中文口吻、格式和信息组织更贴近日常工作场景。",
+          "value": "减少额外改写成本。",
+          "scenario": "适合写总结、提纲和内部沟通稿。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "资料阅读",
+          "description": "快速总结长文、PDF 或网页材料的核心结论。"
+        },
+        {
+          "title": "方案起草",
+          "description": "输出中文提纲、纪要、汇报摘要和对比表。"
+        },
+        {
+          "title": "学习辅助",
+          "description": "针对课程、研究主题和公开资料做问答梳理。"
+        }
+      ],
+      "pros": [
+        "中文体验顺手",
+        "适合长资料总结",
+        "连续追问成本低"
+      ],
+      "cons": [
+        "专业领域结论仍需核验",
+        "高强度场景依赖稳定网络",
+        "并不主打实时引用"
+      ],
+      "pricingText": "提供免费入口，面向更高频和更重度使用时可关注后续配额策略。",
+      "pricingModel": "免费",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Kimi 适合什么用户？",
+          "answer": "更适合中文资料阅读较多、需要高频问答和总结的个人与团队用户。"
+        },
+        {
+          "question": "Kimi 更适合做写作还是问答？",
+          "answer": "两者都可以，但它在中文资料理解、总结和追问场景里更有优势。"
+        },
+        {
+          "question": "Kimi 能直接做信息检索吗？",
+          "answer": "可以辅助检索和整理，但涉及来源可靠性时，仍建议回看原始页面。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "claude",
+        "chatgpt",
+        "perplexity"
+      ],
+      "categorySlug": "ai-chat",
+      "tags": [
+        {
+          "name": "中文助手",
+          "slug": "chinese-assistant"
+        },
+        {
+          "name": "长文总结",
+          "slug": "long-text-summary"
+        },
+        {
+          "name": "问答助手",
+          "slug": "qa-assistant"
+        }
+      ],
+      "websiteUrl": "https://www.kimi.com/",
+      "recommendationWeight": 96,
+      "monthlyVisits": "168k",
+      "imageLabel": "KIMI",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=KIMI%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=KIMI%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=KIMI%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=KIMI%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "doubao",
+      "title": "豆包",
+      "tagline": "适合中文对话、创意陪伴与轻量办公问答的 AI 助手",
+      "excerpt": "豆包更偏轻量、易用的中文对话体验，适合日常问答和内容灵感整理。",
+      "description": [
+        "豆包是面向大众用户的中文 AI 助手，强调快速响应、轻量交互和低门槛使用。",
+        "它适合个人用户、内容创作者和轻办公场景，用来做灵感整理、日常问答和简单任务分解。",
+        "如果你希望先把 AI 用于高频的小任务，而不是一开始就进入复杂工作流，豆包更容易快速上手。"
+      ],
+      "targetUsers": [
+        "个人用户",
+        "内容创作者",
+        "轻办公用户",
+        "新手用户"
+      ],
+      "coreFeatures": [
+        {
+          "title": "轻量对话体验",
+          "description": "适合快速提问、获取建议和完成简单内容整理。",
+          "value": "降低第一次使用 AI 的理解成本。",
+          "scenario": "适合零散问答、灵感记录和生活场景辅助。"
+        },
+        {
+          "title": "中文表达自然",
+          "description": "中文沟通风格更贴近日常表达。",
+          "value": "减少改写和理解偏差。",
+          "scenario": "适合写短文案、做标题脑暴和整理提纲。"
+        },
+        {
+          "title": "多场景覆盖",
+          "description": "从生活建议到工作小任务都能快速给出可执行答案。",
+          "value": "适合作为普适型日常入口。",
+          "scenario": "适合问答、清单整理和轻量内容生成。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "生活问答",
+          "description": "快速获得路线、计划、学习和日常决策建议。"
+        },
+        {
+          "title": "内容灵感",
+          "description": "写标题、短视频脚本提纲和社媒文案方向。"
+        },
+        {
+          "title": "办公辅助",
+          "description": "整理待办、总结聊天内容和做简单方案草稿。"
+        }
+      ],
+      "pros": [
+        "中文沟通自然",
+        "上手简单",
+        "适合高频轻任务"
+      ],
+      "cons": [
+        "深度推理能力不是主要卖点",
+        "复杂专业场景仍需复核",
+        "长链路任务需要额外拆解"
+      ],
+      "pricingText": "目前更适合作为日常轻量使用入口，具体商业额度可按官方更新为准。",
+      "pricingModel": "免费",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "豆包适合什么人先用？",
+          "answer": "适合第一次尝试 AI 助手、偏中文场景且以轻任务为主的用户。"
+        },
+        {
+          "question": "豆包适合做复杂方案吗？",
+          "answer": "可以做草稿和思路整理，但复杂方案仍建议结合更强的深度工具。"
+        },
+        {
+          "question": "豆包更适合日常还是工作？",
+          "answer": "两者都能覆盖，但它在轻办公和高频日常问答里更有优势。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "kimi",
+        "chatgpt",
+        "claude"
+      ],
+      "categorySlug": "ai-chat",
+      "tags": [
+        {
+          "name": "中文对话",
+          "slug": "chinese-chat"
+        },
+        {
+          "name": "灵感整理",
+          "slug": "idea-organizing"
+        },
+        {
+          "name": "轻办公",
+          "slug": "light-office"
+        }
+      ],
+      "websiteUrl": "https://www.doubao.com/",
+      "recommendationWeight": 91,
+      "monthlyVisits": "136k",
+      "imageLabel": "DOUBAO",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=DOUBAO%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=DOUBAO%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=DOUBAO%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=DOUBAO%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "notion-ai",
+      "title": "Notion AI",
+      "tagline": "适合知识整理、写作辅助与团队文档协作的 AI 工具",
+      "excerpt": "Notion AI 更适合已经在 Notion 里沉淀资料、需要边写边整理的人。",
+      "description": [
+        "Notion AI 是在 Notion 工作空间中嵌入的 AI 助手，强调写作、整理和知识协作一体化。",
+        "它更适合内容团队、运营、管理者和希望把资料、项目、文档放在同一处的人。",
+        "如果你的需求是边写边整理、在同一空间里做知识管理，它通常比单点工具更顺畅。"
+      ],
+      "targetUsers": [
+        "内容团队",
+        "运营团队",
+        "知识工作者",
+        "协作团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "文档内写作辅助",
+          "description": "可以在现有文档里直接续写、改写和总结。",
+          "value": "避免在多个工具之间拷来拷去。",
+          "scenario": "适合日报、周报、方案和知识库维护。"
+        },
+        {
+          "title": "知识整理",
+          "description": "帮助用户把零散信息整理成更清晰的结构。",
+          "value": "提高团队资料的可复用性。",
+          "scenario": "适合搭团队 wiki、项目文档和 SOP。"
+        },
+        {
+          "title": "协作工作流",
+          "description": "AI 与 Notion 原有文档协作能力深度结合。",
+          "value": "写作、沉淀和协作不会被割裂。",
+          "scenario": "适合长期内容生产和团队知识管理。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "团队文档协作",
+          "description": "把需求、会议纪要和项目文档统一管理。"
+        },
+        {
+          "title": "内容生产",
+          "description": "直接在文档里生成提纲、改写文案和整理素材。"
+        },
+        {
+          "title": "知识库沉淀",
+          "description": "把零散资料结构化，方便后续复用。"
+        }
+      ],
+      "pros": [
+        "与文档工作流结合紧",
+        "适合长期知识沉淀",
+        "团队协作体验自然"
+      ],
+      "cons": [
+        "前提是你已经在用 Notion",
+        "复杂结构化数据库能力仍需手动设计",
+        "并不是最强的独立搜索工具"
+      ],
+      "pricingText": "依附于 Notion 使用，AI 能力通常和工作区计划相关。",
+      "pricingModel": "订阅",
+      "platforms": [
+        "Web",
+        "桌面端",
+        "移动端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Notion AI 适合个人用户吗？",
+          "answer": "适合，尤其适合已经习惯用 Notion 做记录和整理的人。"
+        },
+        {
+          "question": "它适合做团队知识库吗？",
+          "answer": "适合，这是它最有优势的使用方式之一。"
+        },
+        {
+          "question": "它和 Claude 的区别是什么？",
+          "answer": "Notion AI 更偏内嵌到文档协作流程，Claude 更偏通用深度对话与写作。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "claude",
+        "gamma",
+        "perplexity"
+      ],
+      "categorySlug": "ai-writing",
+      "tags": [
+        {
+          "name": "会议纪要",
+          "slug": "meeting-notes"
+        },
+        {
+          "name": "知识库问答",
+          "slug": "knowledge-base-qa"
+        },
+        {
+          "name": "SEO 写作",
+          "slug": "seo-writing"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuDcD46z2Lm7gI61Sxy1RaQhQR9OzhcmjqmHVuXKyqfW08yV5xftcX_5uaF2uoSwgx7Ou2LvT2bogF-zyFW_ZHs0vE1t5jL1k_ULhnQp9hlmfVJf8f1mQiS0UqKhrY2kpnCj896S8E_7drr4SgEyFo3i-hul7hye0Le2yoaNQ1YrFxa81LMkfiM7iUzl0zzDXfImvg6Jsjgn9lBTdAUtXmLMRdAbtBc_2wkPQX-I65P9W639SoPmls7o64JuePXtOQdBTi1a4m4Ph5s"
+      ],
+      "websiteUrl": "https://www.notion.com/product/ai",
+      "recommendationWeight": 91,
+      "monthlyVisits": "63.7k",
+      "createdAt": "2026-04-07",
+      "updatedAt": "2026-04-15"
+    },
+    {
+      "slug": "jasper",
+      "title": "Jasper",
+      "tagline": "适合营销文案、品牌内容和团队协作写作的 AI 工具",
+      "excerpt": "Jasper 更适合品牌营销团队批量生成文案、活动素材和多渠道内容。",
+      "description": [
+        "Jasper 是面向营销团队的 AI 写作工具，强调品牌语气、模板化工作流和多人协作。",
+        "它更适合市场、增长和内容团队处理落地页、广告文案和活动内容等高频输出任务。",
+        "如果你需要把写作流程标准化，让多人围绕同一品牌口径稳定输出，Jasper 的定位会更清晰。"
+      ],
+      "targetUsers": [
+        "市场团队",
+        "增长团队",
+        "品牌运营",
+        "内容编辑"
+      ],
+      "coreFeatures": [
+        {
+          "title": "营销模板丰富",
+          "description": "覆盖广告、邮件、落地页和社媒等高频营销内容模板。",
+          "value": "缩短从 brief 到初稿的时间。",
+          "scenario": "适合活动上线和内容批量生产。"
+        },
+        {
+          "title": "品牌语气控制",
+          "description": "适合围绕既有品牌表达风格统一输出。",
+          "value": "减少多人协作下的语气漂移。",
+          "scenario": "适合品牌号、官网和 campaign 文案。"
+        },
+        {
+          "title": "团队写作协作",
+          "description": "支持多人在共同内容流程里迭代文案。",
+          "value": "更适合内容团队标准化交付。",
+          "scenario": "适合市场部、代理商和内容工厂场景。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "广告投放",
+          "description": "生成广告标题、描述和多版本投放文案。"
+        },
+        {
+          "title": "品牌内容",
+          "description": "批量产出官网、海报和活动页文案。"
+        },
+        {
+          "title": "渠道运营",
+          "description": "同步生成邮件、社媒和落地页内容。"
+        }
+      ],
+      "pros": [
+        "营销场景清晰",
+        "模板体系成熟",
+        "适合团队流程化协作"
+      ],
+      "cons": [
+        "更偏英文营销工作流",
+        "通用写作不一定最优",
+        "长期使用通常需要订阅"
+      ],
+      "pricingText": "面向营销团队场景，一般以订阅方式提供更完整的模板和协作能力。",
+      "pricingModel": "订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Jasper 更适合谁？",
+          "answer": "更适合市场、增长和品牌团队做模板化内容生产。"
+        },
+        {
+          "question": "Jasper 适合中文内容吗？",
+          "answer": "可以使用，但它的强项仍然在英文营销文案和品牌工作流。"
+        },
+        {
+          "question": "Jasper 和通用聊天工具有什么差别？",
+          "answer": "它更强调营销模板、品牌口径和团队协作，而不是泛用问答。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "notion-ai",
+        "copy-ai",
+        "claude"
+      ],
+      "categorySlug": "ai-writing",
+      "tags": [
+        {
+          "name": "营销文案",
+          "slug": "marketing-copy"
+        },
+        {
+          "name": "品牌写作",
+          "slug": "brand-writing"
+        },
+        {
+          "name": "内容团队",
+          "slug": "content-team"
+        }
+      ],
+      "websiteUrl": "https://www.jasper.ai/",
+      "recommendationWeight": 90,
+      "monthlyVisits": "84k",
+      "imageLabel": "JASPER",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=JASPER%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=JASPER%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=JASPER%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=JASPER%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "copy-ai",
+      "title": "Copy.ai",
+      "tagline": "适合销售、增长和内容团队快速生成转化型文案",
+      "excerpt": "Copy.ai 适合处理销售邮件、社媒文案和转化导向的内容生产。",
+      "description": [
+        "Copy.ai 是偏增长与销售场景的 AI 写作工具，主打快速生成高转化文案和流程化内容任务。",
+        "它更适合市场、销售和运营团队在冷启动邮件、跟进话术和活动宣传中快速形成多版本文案。",
+        "如果你关注速度、模板和团队重复任务的自动化，Copy.ai 会比通用助手更贴近业务动作。"
+      ],
+      "targetUsers": [
+        "销售团队",
+        "增长运营",
+        "市场团队",
+        "创业团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "转化导向模板",
+          "description": "提供邮件、外呼、活动宣传等偏转化场景的写作入口。",
+          "value": "让文案更贴近业务目标，而不是泛泛表达。",
+          "scenario": "适合销售和增长团队做渠道触达。"
+        },
+        {
+          "title": "多版本生成",
+          "description": "一次生成多个方向的文案版本，便于筛选与测试。",
+          "value": "加快 A/B 测试准备效率。",
+          "scenario": "适合社媒、广告和邮件营销。"
+        },
+        {
+          "title": "流程化输出",
+          "description": "适合把重复写作动作纳入标准流程。",
+          "value": "降低团队重复劳动。",
+          "scenario": "适合高频活动和触达任务。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "销售外联",
+          "description": "生成开发信、跟进信和预约沟通话术。"
+        },
+        {
+          "title": "活动传播",
+          "description": "快速起草活动介绍、卖点文案和社媒宣传内容。"
+        },
+        {
+          "title": "增长实验",
+          "description": "批量准备不同语气和角度的测试文案。"
+        }
+      ],
+      "pros": [
+        "适合转化场景",
+        "生成速度快",
+        "便于多版本测试"
+      ],
+      "cons": [
+        "偏业务文案，不适合深度长文",
+        "中文工作流不是核心优势",
+        "专业表达仍需 review"
+      ],
+      "pricingText": "一般通过订阅提供更完整的模版与自动化能力，适合有持续内容产出需求的团队。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Copy.ai 适合什么团队？",
+          "answer": "更适合销售、增长和市场团队做转化型文案生产。"
+        },
+        {
+          "question": "Copy.ai 适合写长文章吗？",
+          "answer": "可以辅助起稿，但它更擅长短文案、外联和活动传播内容。"
+        },
+        {
+          "question": "Copy.ai 和 Jasper 怎么选？",
+          "answer": "如果更偏销售和增长动作可以先看 Copy.ai；偏品牌营销协同可优先 Jasper。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "jasper",
+        "notion-ai",
+        "chatgpt"
+      ],
+      "categorySlug": "ai-writing",
+      "tags": [
+        {
+          "name": "销售文案",
+          "slug": "sales-copy"
+        },
+        {
+          "name": "增长运营",
+          "slug": "growth-ops"
+        },
+        {
+          "name": "转化写作",
+          "slug": "conversion-writing"
+        }
+      ],
+      "websiteUrl": "https://www.copy.ai/",
+      "recommendationWeight": 87,
+      "monthlyVisits": "71k",
+      "imageLabel": "COPY AI",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=COPY%20AI%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=COPY%20AI%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=COPY%20AI%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=COPY%20AI%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "deepl-write",
+      "title": "DeepL Write",
+      "tagline": "适合改写、润色和提升正式表达质量的写作工具",
+      "excerpt": "DeepL Write 更适合对现有文本做润色、纠错和正式化改写。",
+      "description": [
+        "DeepL Write 是偏改写和润色的 AI 写作工具，适合在已有文本基础上提升清晰度、准确度和正式程度。",
+        "它更适合需要高质量表达的商务沟通、邮件、报告和多语言写作场景。",
+        "如果你的核心需求不是从零生成，而是把原有内容写得更准确、更专业，DeepL Write 会更对口。"
+      ],
+      "targetUsers": [
+        "商务沟通用户",
+        "编辑",
+        "跨语种团队",
+        "职场写作者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "句子润色",
+          "description": "对现有文本进行措辞优化、语法修正和语气调整。",
+          "value": "减少人工反复改稿时间。",
+          "scenario": "适合邮件、提案和正式文件。"
+        },
+        {
+          "title": "正式表达强化",
+          "description": "更适合把口语化内容转成商务或专业表达。",
+          "value": "提升对外沟通专业度。",
+          "scenario": "适合客户沟通和国际化团队协作。"
+        },
+        {
+          "title": "多语言写作辅助",
+          "description": "适合在翻译和写作之间衔接润色流程。",
+          "value": "降低跨语种表达误差。",
+          "scenario": "适合跨境、电商和国际业务场景。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "邮件润色",
+          "description": "修正文法、统一语气并提升正式感。"
+        },
+        {
+          "title": "报告改写",
+          "description": "优化表述逻辑和专业措辞。"
+        },
+        {
+          "title": "跨语种协作",
+          "description": "在翻译后继续提升文本可读性与自然度。"
+        }
+      ],
+      "pros": [
+        "润色改写稳定",
+        "适合正式表达",
+        "跨语种协作友好"
+      ],
+      "cons": [
+        "不主打从零生成",
+        "创意写作不是主要方向",
+        "高阶能力通常需订阅"
+      ],
+      "pricingText": "适合对现有内容做高频润色和校对，深度使用通常需要订阅计划。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文",
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "DeepL Write 适合什么任务？",
+          "answer": "更适合润色、改写、语气调整和正式表达优化。"
+        },
+        {
+          "question": "DeepL Write 可以替代写作助手吗？",
+          "answer": "如果你主要是从零起稿，通用写作工具会更合适；如果是改稿，它更有优势。"
+        },
+        {
+          "question": "DeepL Write 适合中文吗？",
+          "answer": "可以作为辅助使用，但它在英文和跨语种表达优化上更突出。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "notion-ai",
+        "jasper",
+        "claude"
+      ],
+      "categorySlug": "ai-writing",
+      "tags": [
+        {
+          "name": "润色改写",
+          "slug": "rewriting"
+        },
+        {
+          "name": "正式表达",
+          "slug": "formal-writing"
+        },
+        {
+          "name": "邮件写作",
+          "slug": "email-writing"
+        }
+      ],
+      "websiteUrl": "https://www.deepl.com/write",
+      "recommendationWeight": 85,
+      "monthlyVisits": "63k",
+      "imageLabel": "DEEPL WRITE",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=DEEPL%20WRITE%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=DEEPL%20WRITE%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=DEEPL%20WRITE%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=DEEPL%20WRITE%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "midjourney-v6",
+      "title": "Midjourney v6",
+      "tagline": "适合高审美视觉创作与风格探索的 AI 绘图工具",
+      "excerpt": "Midjourney 更适合追求画面质感、风格表达和商业视觉灵感的人群。",
+      "description": [
+        "Midjourney 是 AI 绘图领域里最具代表性的产品之一，强调风格表现、细节质感和艺术方向。",
+        "它更适合设计师、品牌团队、自媒体和需要高质量视觉灵感的创作者。",
+        "如果你的目标是做封面、概念图、品牌视觉尝试或海报草案，它通常会比通用工具更有质感。"
+      ],
+      "targetUsers": [
+        "设计师",
+        "品牌团队",
+        "自媒体",
+        "创意团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "高质感生图",
+          "description": "偏向生成细节丰富、氛围明确的视觉作品。",
+          "value": "适合用来寻找更成熟的视觉方向，而不是只出基础素材。",
+          "scenario": "适合做海报、封面、KV 方向和艺术化画面。"
+        },
+        {
+          "title": "风格探索",
+          "description": "对风格控制、画面气质和艺术表达较强。",
+          "value": "帮助团队快速看见多个视觉风格方案。",
+          "scenario": "适合品牌视觉、内容封面和概念设定。"
+        },
+        {
+          "title": "灵感发散",
+          "description": "善于把模糊的创意方向变成可讨论的画面。",
+          "value": "让设计讨论更高效，减少空转。",
+          "scenario": "适合前期头脑风暴和创意草图阶段。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "自媒体封面",
+          "description": "快速探索更抓眼球的视觉封面风格。"
+        },
+        {
+          "title": "品牌海报",
+          "description": "先做风格稿，再进入正式设计和修图。"
+        },
+        {
+          "title": "概念设定",
+          "description": "用来做角色、场景和氛围的前期尝试。"
+        }
+      ],
+      "pros": [
+        "视觉质感强",
+        "适合风格探索",
+        "灵感发散效率高"
+      ],
+      "cons": [
+        "上手有一定门槛",
+        "可控性需要经验积累",
+        "并非所有场景都适合直接商用"
+      ],
+      "pricingText": "以付费计划为主，更适合高频创作需求。",
+      "pricingModel": "订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文为主"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Midjourney 支持中文吗？",
+          "answer": "可以使用中文提示，但英文提示在细节控制上通常更稳定。"
+        },
+        {
+          "question": "适合新手吗？",
+          "answer": "适合，但需要一点时间熟悉提示词和风格控制方法。"
+        },
+        {
+          "question": "它和普通 AI 生图工具差别在哪里？",
+          "answer": "主要差在审美质量、风格表达和整体画面完成度。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "sora",
+        "gamma",
+        "notion-ai"
+      ],
+      "categorySlug": "ai-image",
+      "tags": [
+        {
+          "name": "图片生成",
+          "slug": "image-generation"
+        },
+        {
+          "name": "海报设计",
+          "slug": "poster-design"
+        },
+        {
+          "name": "封面灵感",
+          "slug": "cover-idea"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuCh2xIB3j4S-_sJn_6MPJRDC4sf0cIv6oQgP6qKQQ7meNrm1EWbUqPdARQBB42nS0oxvJin5aj2tUPANDM8S_0U-pZ7Rilxp1GrhdiMYxyZnFwQHjtE2qH6B89uZs22VZd2Ry1QfUwjUKGtdiSXTOBdqQBfothSC6YVOboF-jVEYLgTeW1oRMhpdsekASAgG_qZC2aHV6y_zKUhiMpz4jPAS22GRrIBlJZxzyH7WbezqtuwEZc90Z3puO8YPcpP5QxnjcDoFcq0HgI"
+      ],
+      "websiteUrl": "https://www.midjourney.com",
+      "recommendationWeight": 96,
+      "monthlyVisits": "109.4k",
+      "createdAt": "2026-04-10",
+      "updatedAt": "2026-04-16"
+    },
+    {
+      "slug": "ideogram",
+      "title": "Ideogram",
+      "tagline": "适合海报、文字海报和创意概念图生成的 AI 绘图工具",
+      "excerpt": "Ideogram 更适合需要同时兼顾图像风格与画面文字表现的场景。",
+      "description": [
+        "Ideogram 是面向创意海报和概念图场景的 AI 绘图工具，在文字融入画面方面比较有辨识度。",
+        "它适合品牌设计、活动宣传和社媒视觉制作，用来快速做带文字元素的主视觉草图。",
+        "如果你的需求是兼顾构图、风格和画面文字可读性，Ideogram 通常值得纳入备选。"
+      ],
+      "targetUsers": [
+        "品牌设计师",
+        "社媒运营",
+        "活动策划",
+        "内容创作者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "文字海报生成",
+          "description": "在海报类画面里更适合处理标题、短语和排版感。",
+          "value": "减少后期重新拼字的工作量。",
+          "scenario": "适合活动海报、封面图和社媒主视觉。"
+        },
+        {
+          "title": "风格概念探索",
+          "description": "适合快速尝试不同视觉方向和构图。",
+          "value": "帮助团队更快进入审稿和筛选阶段。",
+          "scenario": "适合品牌提案和灵感探索。"
+        },
+        {
+          "title": "出图效率稳定",
+          "description": "适合高频试稿和快速迭代多版方案。",
+          "value": "缩短从想法到可讨论画面的时间。",
+          "scenario": "适合营销内容和活动视觉预演。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "海报草图",
+          "description": "生成活动主视觉、封面图和宣传海报参考。"
+        },
+        {
+          "title": "品牌概念",
+          "description": "测试字体感、配色和视觉调性方向。"
+        },
+        {
+          "title": "社媒创意",
+          "description": "快速产出适合短内容传播的视觉素材。"
+        }
+      ],
+      "pros": [
+        "文字海报场景突出",
+        "适合概念探索",
+        "迭代速度快"
+      ],
+      "cons": [
+        "商业精修仍需设计师接手",
+        "复杂中文文本表现有限",
+        "长期稳定使用依赖订阅"
+      ],
+      "pricingText": "适合高频创意试稿与视觉方向探索，更多额度通常需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Ideogram 适合什么类型的设计？",
+          "answer": "更适合海报、封面图和需要文字元素的创意视觉场景。"
+        },
+        {
+          "question": "Ideogram 适合中文海报吗？",
+          "answer": "可以尝试，但复杂中文排版通常仍需要后期设计工具配合。"
+        },
+        {
+          "question": "Ideogram 和 Midjourney 怎么选？",
+          "answer": "如果更看重文字海报和传播物料概念，可优先尝试 Ideogram。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "midjourney-v6",
+        "leonardo-ai",
+        "gamma"
+      ],
+      "categorySlug": "ai-image",
+      "tags": [
+        {
+          "name": "海报设计",
+          "slug": "poster-design"
+        },
+        {
+          "name": "文字海报",
+          "slug": "text-poster"
+        },
+        {
+          "name": "品牌视觉",
+          "slug": "brand-visual"
+        }
+      ],
+      "websiteUrl": "https://ideogram.ai/",
+      "recommendationWeight": 89,
+      "monthlyVisits": "79k",
+      "imageLabel": "IDEOGRAM",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=IDEOGRAM%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=IDEOGRAM%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=IDEOGRAM%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=IDEOGRAM%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "leonardo-ai",
+      "title": "Leonardo AI",
+      "tagline": "适合游戏素材、商业插画和可控风格输出的 AI 绘图平台",
+      "excerpt": "Leonardo AI 更适合需要可控风格、多轮迭代和商业素材生产的团队。",
+      "description": [
+        "Leonardo AI 是偏生产型的 AI 绘图平台，强调风格控制、素材管理和高频出图工作流。",
+        "它比较适合游戏、品牌和电商团队在角色、场景、素材和商业视觉上做持续迭代。",
+        "如果你看重出图可控性、版本管理和素材复用，而不只是单次灵感生成，Leonardo AI 会更合适。"
+      ],
+      "targetUsers": [
+        "游戏团队",
+        "电商设计师",
+        "商业插画师",
+        "品牌视觉团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "风格控制",
+          "description": "适合围绕既定画风持续生成相近视觉结果。",
+          "value": "提升商业素材的一致性。",
+          "scenario": "适合角色、场景和品牌视觉延展。"
+        },
+        {
+          "title": "素材生产工作流",
+          "description": "更适合高频多轮出图，而不是偶发单次生成。",
+          "value": "提高批量生产效率。",
+          "scenario": "适合游戏原画、电商主图和素材库建设。"
+        },
+        {
+          "title": "商业可用导向",
+          "description": "适合做相对可控的商业概念草图和方向验证。",
+          "value": "减少从灵感到可用素材的转换成本。",
+          "scenario": "适合内部提案和项目预演。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "游戏素材",
+          "description": "快速生成角色概念、场景方向和道具参考。"
+        },
+        {
+          "title": "电商视觉",
+          "description": "制作产品氛围图、主题 KV 和营销素材。"
+        },
+        {
+          "title": "商业插画",
+          "description": "为海报、官网和内容专题准备视觉方案。"
+        }
+      ],
+      "pros": [
+        "适合持续生产",
+        "风格控制较好",
+        "商业素材场景友好"
+      ],
+      "cons": [
+        "高阶玩法有学习成本",
+        "最终商用仍需版权与质量审核",
+        "深度功能一般需要订阅"
+      ],
+      "pricingText": "更适合有持续素材产出需求的团队与创作者，高频使用通常需要订阅计划。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Leonardo AI 更适合什么类型的项目？",
+          "answer": "更适合游戏、电商和商业素材等需要持续产出的项目。"
+        },
+        {
+          "question": "Leonardo AI 和 Midjourney 区别是什么？",
+          "answer": "Leonardo AI 更偏生产流程和风格可控，Midjourney 更强调成片审美与社区创作。"
+        },
+        {
+          "question": "Leonardo AI 适合设计团队吗？",
+          "answer": "适合，尤其是需要多轮迭代和素材沉淀的视觉团队。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "midjourney-v6",
+        "ideogram",
+        "runway"
+      ],
+      "categorySlug": "ai-image",
+      "tags": [
+        {
+          "name": "商业插画",
+          "slug": "commercial-illustration"
+        },
+        {
+          "name": "游戏素材",
+          "slug": "game-assets"
+        },
+        {
+          "name": "风格控制",
+          "slug": "style-control"
+        }
+      ],
+      "websiteUrl": "https://leonardo.ai/",
+      "recommendationWeight": 88,
+      "monthlyVisits": "74k",
+      "imageLabel": "LEONARDO",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=LEONARDO%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=LEONARDO%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=LEONARDO%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=LEONARDO%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "tongyi-wanxiang",
+      "title": "通义万相",
+      "tagline": "适合中文创意图像生成与国内业务场景落地的 AI 绘图工具",
+      "excerpt": "通义万相更适合中文提示词、国内团队试用和业务侧图像生成场景。",
+      "description": [
+        "通义万相是面向中文用户的 AI 图像生成产品，更适合国内团队在营销、内容和业务场景中快速试稿。",
+        "它适合运营、电商和品牌团队基于中文需求生成概念图、活动物料和创意草图。",
+        "如果你的团队更依赖中文提示词和国内服务生态，通义万相会更容易接入现有流程。"
+      ],
+      "targetUsers": [
+        "运营团队",
+        "电商团队",
+        "品牌市场",
+        "中文创作者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "中文提示词友好",
+          "description": "更适合直接用中文描述需求并快速试图。",
+          "value": "降低非设计岗位参与创意生产的门槛。",
+          "scenario": "适合运营、市场和电商团队日常使用。"
+        },
+        {
+          "title": "业务素材生成",
+          "description": "可用于活动物料、封面图和营销创意草图。",
+          "value": "让业务团队更快看到可讨论的视觉方向。",
+          "scenario": "适合专题、海报和社媒内容。"
+        },
+        {
+          "title": "国内生态衔接",
+          "description": "更容易接入本地团队习惯的工作环境。",
+          "value": "减少跨平台切换成本。",
+          "scenario": "适合国内业务团队协作。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "营销试稿",
+          "description": "生成活动海报、封面图和专题视觉草图。"
+        },
+        {
+          "title": "电商素材",
+          "description": "快速尝试商品场景图和氛围图方向。"
+        },
+        {
+          "title": "内容配图",
+          "description": "为文章、视频和社媒内容准备概念图。"
+        }
+      ],
+      "pros": [
+        "中文提示更顺手",
+        "适合国内业务场景",
+        "接入成本相对低"
+      ],
+      "cons": [
+        "高端视觉精修仍需设计师",
+        "复杂风格控制还需摸索",
+        "不同场景稳定性需实测"
+      ],
+      "pricingText": "更适合中文团队在业务场景里快速试用与落地，具体额度与计费以官方版本为准。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "通义万相适合什么团队？",
+          "answer": "更适合中文内容、电商和品牌团队做快速视觉试稿。"
+        },
+        {
+          "question": "通义万相适合专业设计吗？",
+          "answer": "适合前期概念和方向探索，最终商用设计仍建议继续精修。"
+        },
+        {
+          "question": "通义万相和国际绘图工具怎么选？",
+          "answer": "如果你的团队更依赖中文提示词和国内服务生态，可优先试用通义万相。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "midjourney-v6",
+        "ideogram",
+        "doubao"
+      ],
+      "categorySlug": "ai-image",
+      "tags": [
+        {
+          "name": "中文生图",
+          "slug": "chinese-image-gen"
+        },
+        {
+          "name": "营销物料",
+          "slug": "marketing-assets"
+        },
+        {
+          "name": "电商素材",
+          "slug": "ecommerce-assets"
+        }
+      ],
+      "websiteUrl": "https://tongyi.aliyun.com/wanxiang",
+      "recommendationWeight": 86,
+      "monthlyVisits": "66k",
+      "imageLabel": "WANXIANG",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=WANXIANG%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=WANXIANG%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=WANXIANG%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=WANXIANG%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "sora",
+      "title": "Sora",
+      "tagline": "适合创意预演与文生视频探索的 AI 视频工具",
+      "excerpt": "Sora 更适合创意团队做视频概念验证、镜头预演和风格探索。",
+      "description": [
+        "Sora 是面向视频生成场景的 AI 产品，适合用文本描述生成短视频片段和视觉演示。",
+        "它更适合广告创意、内容创作者、品牌团队和影视概念开发场景。",
+        "如果你的需求是快速看见镜头感、场景氛围和故事方向，它比传统分镜沟通更直观。"
+      ],
+      "targetUsers": [
+        "内容创作者",
+        "品牌团队",
+        "视频导演",
+        "创意机构"
+      ],
+      "coreFeatures": [
+        {
+          "title": "文生视频",
+          "description": "输入文字描述即可生成完整短视频片段。",
+          "value": "帮助团队先验证想法，再决定是否进入正式制作。",
+          "scenario": "适合广告概念、短视频创意和产品预告片草案。"
+        },
+        {
+          "title": "镜头感探索",
+          "description": "可以快速测试不同场景、运动和叙事氛围。",
+          "value": "让创意讨论更快从抽象描述变成可见结果。",
+          "scenario": "适合导演、品牌创意和内容策划沟通方向。"
+        },
+        {
+          "title": "概念验证",
+          "description": "在正式拍摄前先产出低成本视觉样片。",
+          "value": "缩短前期探索时间，降低沟通和试错成本。",
+          "scenario": "适合 pitch、提案和创意预演。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "广告提案",
+          "description": "在客户提案阶段快速做出情绪片和概念演示。"
+        },
+        {
+          "title": "内容创作",
+          "description": "先做创意验证，再决定是否进入正式拍摄。"
+        },
+        {
+          "title": "品牌团队",
+          "description": "用来探索产品叙事风格和 campaign 方向。"
+        }
+      ],
+      "pros": [
+        "视频生成门槛低",
+        "适合做概念预演",
+        "对创意沟通帮助明显"
+      ],
+      "cons": [
+        "时长和控制力仍有限",
+        "正式商用前要关注版权和质量边界",
+        "并不适合替代完整后期流程"
+      ],
+      "pricingText": "访问方式和额度依赖平台开放策略，适合阶段性探索与试用。",
+      "pricingModel": "申请 / 额度制",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文为主"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Sora 适合直接商用吗？",
+          "answer": "更适合概念预演和创意验证，正式商用前仍需二次审查素材质量和版权。"
+        },
+        {
+          "question": "它和剪辑软件有冲突吗？",
+          "answer": "没有。它更像前期创意生成工具，而不是后期剪辑替代品。"
+        },
+        {
+          "question": "适合普通用户吗？",
+          "answer": "适合，但价值对创意团队和视频从业者更明显。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "midjourney-v6",
+        "gamma"
+      ],
+      "categorySlug": "ai-video",
+      "tags": [
+        {
+          "name": "文生视频",
+          "slug": "text-to-video"
+        },
+        {
+          "name": "镜头预演",
+          "slug": "shot-preview"
+        },
+        {
+          "name": "创意提案",
+          "slug": "creative-pitch"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCh2xIB3j4S-_sJn_6MPJRDC4sf0cIv6oQgP6qKQQ7meNrm1EWbUqPdARQBB42nS0oxvJin5aj2tUPANDM8S_0U-pZ7Rilxp1GrhdiMYxyZnFwQHjtE2qH6B89uZs22VZd2Ry1QfUwjUKGtdiSXTOBdqQBfothSC6YVOboF-jVEYLgTeW1oRMhpdsekASAgG_qZC2aHV6y_zKUhiMpz4jPAS22GRrIBlJZxzyH7WbezqtuwEZc90Z3puO8YPcpP5QxnjcDoFcq0HgI",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCh2xIB3j4S-_sJn_6MPJRDC4sf0cIv6oQgP6qKQQ7meNrm1EWbUqPdARQBB42nS0oxvJin5aj2tUPANDM8S_0U-pZ7Rilxp1GrhdiMYxyZnFwQHjtE2qH6B89uZs22VZd2Ry1QfUwjUKGtdiSXTOBdqQBfothSC6YVOboF-jVEYLgTeW1oRMhpdsekASAgG_qZC2aHV6y_zKUhiMpz4jPAS22GRrIBlJZxzyH7WbezqtuwEZc90Z3puO8YPcpP5QxnjcDoFcq0HgI",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuCh2xIB3j4S-_sJn_6MPJRDC4sf0cIv6oQgP6qKQQ7meNrm1EWbUqPdARQBB42nS0oxvJin5aj2tUPANDM8S_0U-pZ7Rilxp1GrhdiMYxyZnFwQHjtE2qH6B89uZs22VZd2Ry1QfUwjUKGtdiSXTOBdqQBfothSC6YVOboF-jVEYLgTeW1oRMhpdsekASAgG_qZC2aHV6y_zKUhiMpz4jPAS22GRrIBlJZxzyH7WbezqtuwEZc90Z3puO8YPcpP5QxnjcDoFcq0HgI",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM"
+      ],
+      "websiteUrl": "https://openai.com/sora",
+      "recommendationWeight": 95,
+      "monthlyVisits": "125.4k",
+      "createdAt": "2026-04-11",
+      "updatedAt": "2026-04-16",
+      "isNew": true
+    },
+    {
+      "slug": "runway",
+      "title": "Runway",
+      "tagline": "适合视频生成、镜头预演和团队创意制作的 AI 视频平台",
+      "excerpt": "Runway 更适合创意团队做短片概念验证、镜头试验和视频生成。",
+      "description": [
+        "Runway 是面向创意视频工作流的 AI 平台，适合从想法阶段快速生成镜头和视觉段落。",
+        "它适合广告、短视频和品牌内容团队，用来做概念预演、分镜试验和视觉探索。",
+        "如果你希望在正式拍摄或重制作前先快速验证画面方向，Runway 的价值会比较明显。"
+      ],
+      "targetUsers": [
+        "广告团队",
+        "品牌视频团队",
+        "短片创作者",
+        "视觉导演"
+      ],
+      "coreFeatures": [
+        {
+          "title": "镜头概念生成",
+          "description": "适合快速生成视觉段落和镜头氛围参考。",
+          "value": "缩短从脚本到可视化的时间。",
+          "scenario": "适合提案、分镜预演和创意讨论。"
+        },
+        {
+          "title": "视频编辑辅助",
+          "description": "可用于创意视频工作流中的生成和处理环节。",
+          "value": "提高剪辑前期和方向筛选效率。",
+          "scenario": "适合短片、广告和社媒视频。"
+        },
+        {
+          "title": "团队创意试验",
+          "description": "让团队更快把抽象创意转成可讨论的画面。",
+          "value": "减少空谈阶段的沟通损耗。",
+          "scenario": "适合品牌 campaign 和内容提案。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "广告概念片",
+          "description": "快速验证活动片和品牌视觉方向。"
+        },
+        {
+          "title": "分镜预演",
+          "description": "在正式拍摄前先确认镜头语言与氛围。"
+        },
+        {
+          "title": "社媒短片",
+          "description": "为短视频内容生成可用片段和灵感样稿。"
+        }
+      ],
+      "pros": [
+        "创意视频定位清晰",
+        "适合概念验证",
+        "便于团队协作讨论"
+      ],
+      "cons": [
+        "高质量成片仍需后期",
+        "长视频与高细节场景要反复试验",
+        "订阅成本相对更高"
+      ],
+      "pricingText": "更适合视频和品牌团队做概念验证与持续创作，高阶功能通常需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Runway 更适合什么团队？",
+          "answer": "更适合广告、品牌和创意视频团队做镜头预演与概念验证。"
+        },
+        {
+          "question": "Runway 适合做成片吗？",
+          "answer": "可以作为创意生成与中间素材工具，但高质量成片仍需要后期配合。"
+        },
+        {
+          "question": "Runway 和 Sora 怎么选？",
+          "answer": "如果更看重创意工作流和团队视频制作，可以优先试用 Runway。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "sora",
+        "pika",
+        "kling-ai"
+      ],
+      "categorySlug": "ai-video",
+      "tags": [
+        {
+          "name": "视频生成",
+          "slug": "video-generation"
+        },
+        {
+          "name": "分镜预演",
+          "slug": "storyboard-previs"
+        },
+        {
+          "name": "广告创意",
+          "slug": "ad-creative"
+        }
+      ],
+      "websiteUrl": "https://runwayml.com/",
+      "recommendationWeight": 93,
+      "monthlyVisits": "92k",
+      "imageLabel": "RUNWAY",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=RUNWAY%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=RUNWAY%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=RUNWAY%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=RUNWAY%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "kling-ai",
+      "title": "Kling AI",
+      "tagline": "适合中文创作者和品牌团队尝试文生视频的 AI 视频工具",
+      "excerpt": "Kling AI 更适合中文场景的视频生成、创意验证和国内团队试用。",
+      "description": [
+        "Kling AI 是面向视频生成场景的 AI 产品，适合中文创作者和品牌团队快速试验视频创意。",
+        "它更适合把中文创意需求转成可讨论的视频片段，用于活动提案、社媒创作和品牌内容探索。",
+        "如果你的团队更偏中文工作流，希望先在国内可访问环境中尝试视频生成，Kling AI 值得优先关注。"
+      ],
+      "targetUsers": [
+        "中文创作者",
+        "品牌团队",
+        "活动策划",
+        "社媒运营"
+      ],
+      "coreFeatures": [
+        {
+          "title": "中文视频试稿",
+          "description": "更适合直接使用中文需求做视频概念验证。",
+          "value": "降低视频生成的使用门槛。",
+          "scenario": "适合活动创意、提案和社媒内容制作。"
+        },
+        {
+          "title": "视觉创意转场",
+          "description": "适合把抽象概念快速变成片段级画面。",
+          "value": "帮助团队更快进入视觉判断。",
+          "scenario": "适合 campaign 和品牌短片前期讨论。"
+        },
+        {
+          "title": "国内可用性",
+          "description": "对中文团队的试用和协作更友好。",
+          "value": "减少跨平台使用阻力。",
+          "scenario": "适合本地化团队快速试验视频能力。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "品牌提案",
+          "description": "把创意概念快速生成视频样稿用于内部沟通。"
+        },
+        {
+          "title": "社媒内容",
+          "description": "尝试适合传播的短视频片段和动态素材。"
+        },
+        {
+          "title": "活动预演",
+          "description": "在正式制作前先验证氛围和镜头方向。"
+        }
+      ],
+      "pros": [
+        "中文使用友好",
+        "适合快速试片",
+        "本地团队接入更顺手"
+      ],
+      "cons": [
+        "复杂长视频仍需后期",
+        "高保真画面依赖多轮调试",
+        "结果稳定性要结合场景实测"
+      ],
+      "pricingText": "适合中文团队先快速验证视频生成能力，更多配额和高阶能力以官方方案为准。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Kling AI 适合什么用户？",
+          "answer": "更适合中文创作者、品牌团队和活动内容团队做视频创意试验。"
+        },
+        {
+          "question": "Kling AI 适合商用视频吗？",
+          "answer": "适合前期样稿和概念验证，正式商用成片仍建议继续后期制作。"
+        },
+        {
+          "question": "Kling AI 和国际视频工具相比如何？",
+          "answer": "如果团队更重视中文工作流和可访问性，Kling AI 更值得优先试用。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "sora",
+        "runway",
+        "pika"
+      ],
+      "categorySlug": "ai-video",
+      "tags": [
+        {
+          "name": "中文视频",
+          "slug": "chinese-video"
+        },
+        {
+          "name": "文生视频",
+          "slug": "text-to-video"
+        },
+        {
+          "name": "品牌短片",
+          "slug": "brand-video"
+        }
+      ],
+      "websiteUrl": "https://klingai.com/global/",
+      "recommendationWeight": 89,
+      "monthlyVisits": "69k",
+      "imageLabel": "KLING",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=KLING%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=KLING%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=KLING%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=KLING%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "pika",
+      "title": "Pika",
+      "tagline": "适合短视频创意、动效试验和轻量视频生成的 AI 工具",
+      "excerpt": "Pika 更适合做短视频片段、动效概念和轻量创意视频实验。",
+      "description": [
+        "Pika 是偏轻量创意的视频生成工具，适合快速尝试短片段、动效和视觉氛围。",
+        "它更适合社媒内容创作者、独立视频作者和创意团队做低门槛的视觉试验。",
+        "如果你的目标是先快速做出可看的视频想法，再决定是否进入重制作流程，Pika 会比较合适。"
+      ],
+      "targetUsers": [
+        "短视频创作者",
+        "社媒团队",
+        "独立视频作者",
+        "创意运营"
+      ],
+      "coreFeatures": [
+        {
+          "title": "轻量视频生成",
+          "description": "适合快速生成短片段和视觉氛围样稿。",
+          "value": "让创意验证速度更快。",
+          "scenario": "适合短视频、内容封面动效和视觉实验。"
+        },
+        {
+          "title": "动效表达",
+          "description": "更适合做具有节奏感和情绪感的轻动效内容。",
+          "value": "帮助创作者快速拿到可展示素材。",
+          "scenario": "适合社媒传播和视觉灵感展示。"
+        },
+        {
+          "title": "低门槛试验",
+          "description": "对非专业视频用户更友好。",
+          "value": "适合作为视频创意入门工具。",
+          "scenario": "适合个人创作者和运营团队。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "短视频创意",
+          "description": "快速生成适合发布前测试的创意片段。"
+        },
+        {
+          "title": "社媒动效",
+          "description": "制作活动宣传和品牌传播的轻动效素材。"
+        },
+        {
+          "title": "个人实验",
+          "description": "低门槛尝试视觉想法和镜头氛围。"
+        }
+      ],
+      "pros": [
+        "试错成本低",
+        "适合短片段创作",
+        "创意尝试灵活"
+      ],
+      "cons": [
+        "复杂叙事能力有限",
+        "长视频场景不占优",
+        "商业成片仍需后期处理"
+      ],
+      "pricingText": "更适合做创意试验和短内容制作，持续高频使用一般需要订阅额度。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Pika 适合什么内容？",
+          "answer": "更适合短视频片段、社媒动效和轻量创意视频实验。"
+        },
+        {
+          "question": "Pika 适合专业视频团队吗？",
+          "answer": "适合作为前期灵感工具，但专业团队通常还会结合更完整的视频工作流。"
+        },
+        {
+          "question": "Pika 和 Runway 区别是什么？",
+          "answer": "Pika 更偏轻量创意试验，Runway 更偏面向团队的视频工作流。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "runway",
+        "sora",
+        "kling-ai"
+      ],
+      "categorySlug": "ai-video",
+      "tags": [
+        {
+          "name": "短视频",
+          "slug": "short-video"
+        },
+        {
+          "name": "动效创意",
+          "slug": "motion-creative"
+        },
+        {
+          "name": "轻量视频",
+          "slug": "lightweight-video"
+        }
+      ],
+      "websiteUrl": "https://pika.art/",
+      "recommendationWeight": 88,
+      "monthlyVisits": "58k",
+      "imageLabel": "PIKA",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=PIKA%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=PIKA%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=PIKA%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=PIKA%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "gamma",
+      "title": "Gamma",
+      "tagline": "适合快速生成演示文稿和信息可视化页面的 AI 办公工具",
+      "excerpt": "Gamma 更适合把一段主题或提纲快速变成可以展示的页面和演示内容。",
+      "description": [
+        "Gamma 是面向演示内容和信息组织的 AI 工具，重点在于让用户快速产出结构清晰的展示稿。",
+        "它更适合咨询、销售、创业团队和需要频繁汇报的人。",
+        "如果你的主要需求是做展示稿、方案页、提案文稿，它会比传统从空白 PPT 开始更省时间。"
+      ],
+      "targetUsers": [
+        "销售",
+        "咨询顾问",
+        "创业团队",
+        "职场用户"
+      ],
+      "coreFeatures": [
+        {
+          "title": "AI 生成演示稿",
+          "description": "输入主题即可生成成套演示结构。",
+          "value": "把从零到一的搭建时间压缩到更短。",
+          "scenario": "适合汇报、提案、方案展示。"
+        },
+        {
+          "title": "结构化排版",
+          "description": "自动整理标题、分区和信息节奏。",
+          "value": "让用户先得到完整框架，再逐步改细节。",
+          "scenario": "适合需要快速拿出第一版展示材料的团队。"
+        },
+        {
+          "title": "分享与协作",
+          "description": "更像网页化演示，而不是传统单机文档。",
+          "value": "降低共享、反馈和展示的阻力。",
+          "scenario": "适合团队内部评审与客户沟通。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "销售提案",
+          "description": "快速出一版方案，再针对客户需求细调。"
+        },
+        {
+          "title": "内部汇报",
+          "description": "先拿到完整结构，避免在排版上消耗大量时间。"
+        },
+        {
+          "title": "创业路演",
+          "description": "适合快速整理故事线和展示节奏。"
+        }
+      ],
+      "pros": [
+        "上手快",
+        "展示结构友好",
+        "适合高频汇报场景"
+      ],
+      "cons": [
+        "深度定制排版有限",
+        "复杂品牌规范仍需手动修",
+        "不一定适合极度严谨的咨询模板"
+      ],
+      "pricingText": "提供入门使用方式，更多生成和协作能力通常需要升级。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Gamma 能直接替代 PPT 吗？",
+          "answer": "适合很多常规展示场景，但高度定制的正式模板仍可能需要回到专业软件处理。"
+        },
+        {
+          "question": "适合中文内容吗？",
+          "answer": "适合，尤其适合先快速生成结构和第一版内容。"
+        },
+        {
+          "question": "它和 Notion 有什么不同？",
+          "answer": "Gamma 更偏演示与展示成品，Notion AI 更偏知识整理与协作写作。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "notion-ai",
+        "claude",
+        "sora"
+      ],
+      "categorySlug": "ai-office",
+      "tags": [
+        {
+          "name": "PPT 生成",
+          "slug": "ppt-generation"
+        },
+        {
+          "name": "方案汇报",
+          "slug": "proposal-presentation"
+        },
+        {
+          "name": "演示文稿",
+          "slug": "presentation"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnqBN_nkAR07Hlhx17O7Myh-6QYx9IURapLxi6IiJKiIFoVhYC7Csb_Ats4Zk0ANMgCDkktXGatMjbgaIh-ahkn5jZEJbYW7UIb42CTwYrxSNshaLO48THqndFoNQKV7X2i_T-_ULmR4gXR1MQSxJIjyJ6J164nf8n6xBYso9q4YFJCfP-9TnzB_HFvjepRwj5nRBDxTAWZGwO5vovB212tCtEbEhAV_-KKv_Z4S0GwCd5AowFSZrfXEpgjpbULj34bX9RATNFwxM",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuDcD46z2Lm7gI61Sxy1RaQhQR9OzhcmjqmHVuXKyqfW08yV5xftcX_5uaF2uoSwgx7Ou2LvT2bogF-zyFW_ZHs0vE1t5jL1k_ULhnQp9hlmfVJf8f1mQiS0UqKhrY2kpnCj896S8E_7drr4SgEyFo3i-hul7hye0Le2yoaNQ1YrFxa81LMkfiM7iUzl0zzDXfImvg6Jsjgn9lBTdAUtXmLMRdAbtBc_2wkPQX-I65P9W639SoPmls7o64JuePXtOQdBTi1a4m4Ph5s"
+      ],
+      "websiteUrl": "https://gamma.app",
+      "recommendationWeight": 90,
+      "monthlyVisits": "46.3k",
+      "createdAt": "2026-04-09",
+      "updatedAt": "2026-04-15"
+    },
+    {
+      "slug": "beautiful-ai",
+      "title": "Beautiful.ai",
+      "tagline": "适合商务演示、销售提案和快速成型演示稿的 AI PPT 工具",
+      "excerpt": "Beautiful.ai 更适合商务团队高频制作结构清晰的演示文稿。",
+      "description": [
+        "Beautiful.ai 是偏商务演示场景的 AI PPT 工具，强调版式自动调整和快速成稿。",
+        "它适合销售、咨询和管理团队用来快速制作结构清晰、风格统一的演示稿。",
+        "如果你希望降低排版负担，把精力更多放在信息组织和表达上，Beautiful.ai 的定位会比较合适。"
+      ],
+      "targetUsers": [
+        "销售团队",
+        "咨询顾问",
+        "商务汇报用户",
+        "管理者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "自动版式整理",
+          "description": "在填充内容时自动保持版面相对整洁。",
+          "value": "减少大量手动排版时间。",
+          "scenario": "适合高频汇报和提案制作。"
+        },
+        {
+          "title": "商务模板体系",
+          "description": "适合公司介绍、方案提案和汇报类场景。",
+          "value": "让非设计岗位也能快速做出可展示稿件。",
+          "scenario": "适合销售、咨询和内部汇报。"
+        },
+        {
+          "title": "统一演示风格",
+          "description": "有助于保持不同页之间的视觉一致性。",
+          "value": "减少临近汇报时的大量修样式工作。",
+          "scenario": "适合对外提案和团队共享模板。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "销售提案",
+          "description": "快速制作客户方案和业务介绍材料。"
+        },
+        {
+          "title": "管理汇报",
+          "description": "整理季度复盘、项目进展和经营看板。"
+        },
+        {
+          "title": "内部培训",
+          "description": "生成结构清晰的知识分享演示稿。"
+        }
+      ],
+      "pros": [
+        "适合商务演示",
+        "排版负担小",
+        "模板成熟"
+      ],
+      "cons": [
+        "个性化设计空间有限",
+        "中文生态不是主要优势",
+        "深度协作能力依赖套餐"
+      ],
+      "pricingText": "适合高频做商务演示的团队，完整模板与协作功能一般需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Beautiful.ai 适合什么演示稿？",
+          "answer": "更适合商务提案、销售材料和管理汇报类演示稿。"
+        },
+        {
+          "question": "Beautiful.ai 适合中文团队吗？",
+          "answer": "可以使用，但它的模板与工作流更偏英文商务场景。"
+        },
+        {
+          "question": "Beautiful.ai 和 Gamma 有什么区别？",
+          "answer": "Beautiful.ai 更偏 PPT 与演示排版，Gamma 更偏叙事式展示和轻站点表达。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "gamma",
+        "tome",
+        "canva-magic-design"
+      ],
+      "categorySlug": "ai-office",
+      "tags": [
+        {
+          "name": "商务演示",
+          "slug": "business-presentation"
+        },
+        {
+          "name": "销售提案",
+          "slug": "sales-deck"
+        },
+        {
+          "name": "自动排版",
+          "slug": "auto-layout"
+        }
+      ],
+      "websiteUrl": "https://www.beautiful.ai/",
+      "recommendationWeight": 87,
+      "monthlyVisits": "54k",
+      "imageLabel": "BEAUTIFUL AI",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=BEAUTIFUL%20AI%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=BEAUTIFUL%20AI%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=BEAUTIFUL%20AI%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=BEAUTIFUL%20AI%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "canva-magic-design",
+      "title": "Canva Magic Design",
+      "tagline": "适合海报、演示和社媒素材一体化制作的 AI 办公设计工具",
+      "excerpt": "Canva Magic Design 更适合内容团队同时处理演示稿、海报和社媒素材。",
+      "description": [
+        "Canva Magic Design 把演示、海报和内容素材制作整合在同一工作流中，适合非设计岗位快速产出视觉内容。",
+        "它适合市场、运营和中小团队在一个平台内完成演示稿、封面图和社媒物料。",
+        "如果你的诉求不是单一 PPT，而是希望把多种内容资产放在一个协作空间里统一处理，Canva 会更高效。"
+      ],
+      "targetUsers": [
+        "市场运营",
+        "中小团队",
+        "社媒设计者",
+        "内容团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "一体化内容制作",
+          "description": "同时覆盖演示、海报、社媒和轻设计场景。",
+          "value": "减少多工具来回切换。",
+          "scenario": "适合品牌活动和内容营销团队。"
+        },
+        {
+          "title": "模板资产丰富",
+          "description": "适合快速套用模板并替换文案与素材。",
+          "value": "提高日常内容生产效率。",
+          "scenario": "适合公众号、短视频封面和宣发物料。"
+        },
+        {
+          "title": "协作体验顺滑",
+          "description": "更容易让内容、设计和运营在同一画布上合作。",
+          "value": "缩短沟通与返工链路。",
+          "scenario": "适合小团队高频产出。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "营销物料",
+          "description": "生成活动海报、Banner 和社媒图文素材。"
+        },
+        {
+          "title": "演示文稿",
+          "description": "快速产出宣传类或培训类演示内容。"
+        },
+        {
+          "title": "团队协作",
+          "description": "统一管理内容模板、素材和协作文档。"
+        }
+      ],
+      "pros": [
+        "场景覆盖广",
+        "模板丰富",
+        "团队协作方便"
+      ],
+      "cons": [
+        "复杂专业设计仍有上限",
+        "超细粒度排版需要手动调",
+        "高级协作功能通常收费"
+      ],
+      "pricingText": "适合需要一体化内容制作的团队，完整品牌与协作能力一般需要订阅。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Canva Magic Design 适合什么团队？",
+          "answer": "更适合市场、运营和需要同时处理多类内容资产的团队。"
+        },
+        {
+          "question": "Canva Magic Design 适合做 PPT 吗？",
+          "answer": "适合做宣传类和培训类演示稿，但复杂正式汇报仍可能需要细调。"
+        },
+        {
+          "question": "Canva Magic Design 和 Gamma 的区别是什么？",
+          "answer": "Canva 更偏内容资产一体化生产，Gamma 更偏演示与叙事展示。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "gamma",
+        "beautiful-ai",
+        "midjourney-v6"
+      ],
+      "categorySlug": "ai-office",
+      "tags": [
+        {
+          "name": "内容资产",
+          "slug": "content-assets"
+        },
+        {
+          "name": "社媒设计",
+          "slug": "social-design"
+        },
+        {
+          "name": "团队协作",
+          "slug": "team-collaboration"
+        }
+      ],
+      "websiteUrl": "https://www.canva.com/magic-design/",
+      "recommendationWeight": 86,
+      "monthlyVisits": "77k",
+      "imageLabel": "CANVA",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=CANVA%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=CANVA%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=CANVA%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=CANVA%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "tome",
+      "title": "Tome",
+      "tagline": "适合叙事型演示、项目提案和轻量展示页制作",
+      "excerpt": "Tome 更适合把故事线、方案结构和视觉展示组合成可分享的演示内容。",
+      "description": [
+        "Tome 是偏叙事表达的 AI 演示工具，适合把提案、故事线和视觉素材组织成可分享的展示页面。",
+        "它更适合创意提案、项目介绍和需要讲故事的展示场景，而不只是传统 PPT。",
+        "如果你想让展示材料更像一个完整叙事作品，而不是一页页切换的静态文稿，Tome 更有优势。"
+      ],
+      "targetUsers": [
+        "创意提案者",
+        "产品经理",
+        "创业团队",
+        "内容团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "叙事式展示",
+          "description": "更适合按故事线组织内容，而不是机械分页。",
+          "value": "提升方案展示的连贯性。",
+          "scenario": "适合提案路演和项目介绍。"
+        },
+        {
+          "title": "快速成型",
+          "description": "能较快生成有结构的展示稿初版。",
+          "value": "让团队更快进入修改与演示阶段。",
+          "scenario": "适合创业路演和内部方案讨论。"
+        },
+        {
+          "title": "分享友好",
+          "description": "适合在线查看和分发，而不是局限于本地文件。",
+          "value": "便于团队异步沟通和外部发送。",
+          "scenario": "适合 remote 协作和链接分享。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "融资路演",
+          "description": "整理产品故事、市场机会和商业模式说明。"
+        },
+        {
+          "title": "产品提案",
+          "description": "把问题、方案和价值点组织成完整叙事。"
+        },
+        {
+          "title": "项目介绍",
+          "description": "用更轻的方式呈现团队、成果和后续规划。"
+        }
+      ],
+      "pros": [
+        "叙事感强",
+        "分享体验好",
+        "适合创意提案"
+      ],
+      "cons": [
+        "传统 PPT 场景未必最优",
+        "复杂中文排版仍需校正",
+        "团队模板能力依赖套餐"
+      ],
+      "pricingText": "适合提案和叙事展示场景，高频使用和更多协作能力通常需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Tome 更适合什么类型的内容？",
+          "answer": "更适合讲故事式的产品提案、路演材料和项目介绍。"
+        },
+        {
+          "question": "Tome 能替代传统 PPT 吗？",
+          "answer": "部分场景可以，但如果是严格模板化的正式汇报，传统 PPT 仍然更通用。"
+        },
+        {
+          "question": "Tome 和 Gamma 怎么选？",
+          "answer": "如果更强调叙事和在线展示，可以先看 Tome；偏稳定办公表达可优先 Gamma。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "gamma",
+        "beautiful-ai",
+        "chatgpt"
+      ],
+      "categorySlug": "ai-office",
+      "tags": [
+        {
+          "name": "叙事展示",
+          "slug": "storytelling-deck"
+        },
+        {
+          "name": "路演方案",
+          "slug": "pitch-deck"
+        },
+        {
+          "name": "在线演示",
+          "slug": "online-presentation"
+        }
+      ],
+      "websiteUrl": "https://tome.app/",
+      "recommendationWeight": 84,
+      "monthlyVisits": "47k",
+      "imageLabel": "TOME",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=TOME%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=TOME%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=TOME%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=TOME%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "cursor",
+      "title": "Cursor",
+      "tagline": "适合编码、重构与项目理解的 AI 编程工具",
+      "excerpt": "Cursor 把 AI 深度嵌进编辑器，适合想提升开发效率和理解大型代码库的团队。",
+      "description": [
+        "Cursor 是面向开发者的 AI 编辑器，强调代码补全、项目理解和连续对话式改动。",
+        "它更适合独立开发者、产品工程师和小团队在真实项目中使用，而不是只做简单 demo。",
+        "如果你的主要需求是补全代码、理解陌生项目、解释报错和辅助重构，它通常比通用聊天工具更顺手。"
+      ],
+      "targetUsers": [
+        "独立开发者",
+        "产品工程师",
+        "技术团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "项目级代码理解",
+          "description": "可以围绕整个仓库回答问题，而不是只盯着当前文件。",
+          "value": "缩短熟悉项目结构和定位关键文件的时间。",
+          "scenario": "适合接手老项目、排查问题和做局部重构。"
+        },
+        {
+          "title": "对话式改动",
+          "description": "支持直接描述需求，让 AI 产出成片代码修改。",
+          "value": "减少在编辑器与聊天窗口之间来回切换的损耗。",
+          "scenario": "适合快速实现小功能、重命名和样板代码生成。"
+        },
+        {
+          "title": "错误解释与修复建议",
+          "description": "结合上下文解释报错并给出修复方向。",
+          "value": "加快定位问题的第一步，尤其适合不熟悉的库和框架。",
+          "scenario": "适合调试接口、修测试和解决类型错误。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "前端开发",
+          "description": "快速搭页面、拆组件、补类型和调整状态管理逻辑。"
+        },
+        {
+          "title": "后端开发",
+          "description": "辅助写接口、查日志、生成模型和整理服务边界。"
+        },
+        {
+          "title": "新人入项",
+          "description": "先问项目结构和调用链，再逐步深入关键模块。"
+        }
+      ],
+      "pros": [
+        "编辑器集成强",
+        "适合项目级理解",
+        "对真实开发场景友好"
+      ],
+      "cons": [
+        "依赖开发者自己判断改动质量",
+        "大型变更仍要人工 review",
+        "需要适应新的工作流"
+      ],
+      "pricingText": "通常提供试用或有限免费额度，长期高频使用建议订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "桌面端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Cursor 适合新手吗？",
+          "answer": "适合，但更能发挥价值的是已经有基本开发能力的用户。"
+        },
+        {
+          "question": "它和通用 AI 助手有什么区别？",
+          "answer": "它直接工作在编辑器和仓库上下文里，适合真实编码流程。"
+        },
+        {
+          "question": "它能完全替代开发者吗？",
+          "answer": "不能。它能提效，但架构、取舍和验证仍需要开发者负责。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "claude",
+        "perplexity"
+      ],
+      "categorySlug": "ai-code",
+      "tags": [
+        {
+          "name": "代码补全",
+          "slug": "code-completion"
+        },
+        {
+          "name": "项目理解",
+          "slug": "repo-understanding"
+        },
+        {
+          "name": "重构辅助",
+          "slug": "refactor-assistant"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuB3S1-SZQXKwOEvNPb6c0LXf4iIX83CtIUUjwF6QM66SDkxvlRJ2Jn2VV0RfsRTwrJsql4c5VbpvZG2tLrvIS-o8SuVPetMXi5iJziHLEIk_VYSPsCvrFfYqCVIMI9n3kpvEreH0E-jQtdNOZdXCeuYSe-PjVz4BaepfMYqcBqvhbci2lv9_exsjmGVZmymUm2jFeteASH1QJOIDv3oDAMWEo0HxA_ufO41qWhstS_MwMbVhvTvRtHlMXtqbDRo31MUjYX7TpM2xZk",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuB3S1-SZQXKwOEvNPb6c0LXf4iIX83CtIUUjwF6QM66SDkxvlRJ2Jn2VV0RfsRTwrJsql4c5VbpvZG2tLrvIS-o8SuVPetMXi5iJziHLEIk_VYSPsCvrFfYqCVIMI9n3kpvEreH0E-jQtdNOZdXCeuYSe-PjVz4BaepfMYqcBqvhbci2lv9_exsjmGVZmymUm2jFeteASH1QJOIDv3oDAMWEo0HxA_ufO41qWhstS_MwMbVhvTvRtHlMXtqbDRo31MUjYX7TpM2xZk",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuB3S1-SZQXKwOEvNPb6c0LXf4iIX83CtIUUjwF6QM66SDkxvlRJ2Jn2VV0RfsRTwrJsql4c5VbpvZG2tLrvIS-o8SuVPetMXi5iJziHLEIk_VYSPsCvrFfYqCVIMI9n3kpvEreH0E-jQtdNOZdXCeuYSe-PjVz4BaepfMYqcBqvhbci2lv9_exsjmGVZmymUm2jFeteASH1QJOIDv3oDAMWEo0HxA_ufO41qWhstS_MwMbVhvTvRtHlMXtqbDRo31MUjYX7TpM2xZk",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4"
+      ],
+      "websiteUrl": "https://www.cursor.com",
+      "recommendationWeight": 97,
+      "monthlyVisits": "88.2k",
+      "createdAt": "2026-04-12",
+      "updatedAt": "2026-04-16"
+    },
+    {
+      "slug": "github-copilot",
+      "title": "GitHub Copilot",
+      "tagline": "适合代码补全、注释生成与日常开发提效的 AI 编程助手",
+      "excerpt": "GitHub Copilot 更适合开发者在熟悉编辑器中获得实时补全与代码建议。",
+      "description": [
+        "GitHub Copilot 是面向开发者日常编码流程的 AI 编程助手，强调在编辑器内提供补全、建议和代码解释。",
+        "它适合个人开发者和团队在高频编码阶段减少样板代码、查语法和补全重复逻辑。",
+        "如果你的核心需求是把 AI 直接嵌入 IDE，而不是切到单独聊天窗口，Copilot 是成熟方案之一。"
+      ],
+      "targetUsers": [
+        "前端开发者",
+        "后端开发者",
+        "全栈工程师",
+        "技术团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "编辑器内补全",
+          "description": "在写代码时直接给出下一段建议或整段补全。",
+          "value": "减少重复敲代码的时间。",
+          "scenario": "适合常规业务开发和样板逻辑生成。"
+        },
+        {
+          "title": "代码解释",
+          "description": "辅助理解陌生代码片段和常见实现方式。",
+          "value": "帮助新成员更快进入上下文。",
+          "scenario": "适合阅读旧项目和快速上手模块。"
+        },
+        {
+          "title": "日常开发提效",
+          "description": "更适合高频小任务和重复性工作。",
+          "value": "释放开发者注意力去处理关键逻辑。",
+          "scenario": "适合接口封装、测试草稿和常见函数编写。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "代码补全",
+          "description": "在 IDE 中实时生成函数、组件和样板代码。"
+        },
+        {
+          "title": "项目上手",
+          "description": "辅助理解陌生模块和现有调用链。"
+        },
+        {
+          "title": "测试草稿",
+          "description": "快速生成测试用例和辅助脚本初版。"
+        }
+      ],
+      "pros": [
+        "编辑器集成成熟",
+        "适合高频编码",
+        "团队接受成本低"
+      ],
+      "cons": [
+        "大改动仍需人工审查",
+        "复杂架构理解有限",
+        "持续使用依赖订阅"
+      ],
+      "pricingText": "适合把 AI 直接纳入日常编码流程，高频使用和团队版通常需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "Visual Studio"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "GitHub Copilot 更适合什么开发场景？",
+          "answer": "更适合日常编码、补全样板逻辑和在 IDE 内高频获得建议。"
+        },
+        {
+          "question": "GitHub Copilot 能替代代码 review 吗？",
+          "answer": "不能。生成代码仍需要开发者自行 review、测试和把关。"
+        },
+        {
+          "question": "GitHub Copilot 和 Cursor 怎么选？",
+          "answer": "如果更重视熟悉 IDE 内的补全体验，可以先用 Copilot；想要更强项目级对话可看 Cursor。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "cursor",
+        "windsurf",
+        "tongyi-lingma"
+      ],
+      "categorySlug": "ai-code",
+      "tags": [
+        {
+          "name": "代码补全",
+          "slug": "code-completion"
+        },
+        {
+          "name": "IDE 助手",
+          "slug": "ide-assistant"
+        },
+        {
+          "name": "开发提效",
+          "slug": "dev-productivity"
+        }
+      ],
+      "websiteUrl": "https://github.com/features/copilot",
+      "recommendationWeight": 95,
+      "monthlyVisits": "101k",
+      "imageLabel": "COPILOT",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=COPILOT%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=COPILOT%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=COPILOT%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=COPILOT%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "windsurf",
+      "title": "Windsurf",
+      "tagline": "适合对话式编程、项目级理解与连续改动的 AI 开发工具",
+      "excerpt": "Windsurf 更适合需要项目级上下文理解和连续修改的大型开发任务。",
+      "description": [
+        "Windsurf 是偏对话式编程工作流的 AI 开发工具，适合结合项目上下文做连续改动和代码解释。",
+        "它更适合独立开发者和产品工程师在真实项目中完成从理解、实现到修复的一整段流程。",
+        "如果你希望 AI 不只是补全一两行代码，而是能围绕任务连续推进，Windsurf 更值得关注。"
+      ],
+      "targetUsers": [
+        "独立开发者",
+        "产品工程师",
+        "技术创业者",
+        "小型技术团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "项目级上下文",
+          "description": "更适合围绕整个项目结构理解需求和生成改动。",
+          "value": "减少频繁复制上下文的成本。",
+          "scenario": "适合接手旧项目和完成跨文件修改。"
+        },
+        {
+          "title": "对话式改动",
+          "description": "可以基于需求描述持续修改代码并解释原因。",
+          "value": "让实现过程更连贯。",
+          "scenario": "适合修 bug、重构和做小功能迭代。"
+        },
+        {
+          "title": "工程任务推进",
+          "description": "更强调把任务从分析推进到修改完成。",
+          "value": "更贴近真实开发节奏。",
+          "scenario": "适合多步骤开发任务。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "跨文件修改",
+          "description": "围绕一个需求同时调整组件、状态和接口层。"
+        },
+        {
+          "title": "项目理解",
+          "description": "快速梳理代码结构和关键调用链。"
+        },
+        {
+          "title": "问题修复",
+          "description": "结合上下文分析报错并推进修复。"
+        }
+      ],
+      "pros": [
+        "适合连续任务",
+        "项目理解较强",
+        "更贴近真实开发流程"
+      ],
+      "cons": [
+        "结果仍需人工验收",
+        "对大范围重构要谨慎 review",
+        "团队协作规范仍要自己把控"
+      ],
+      "pricingText": "适合重度使用 AI 参与工程任务的开发者，高阶额度和完整体验通常需要订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "桌面端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Windsurf 适合什么类型的开发者？",
+          "answer": "更适合独立开发者、产品工程师和需要持续推进任务的小团队。"
+        },
+        {
+          "question": "Windsurf 和 Cursor 的区别是什么？",
+          "answer": "两者都偏项目级工作流，选择上更适合根据团队偏好的编辑体验来定。"
+        },
+        {
+          "question": "Windsurf 适合新项目还是旧项目？",
+          "answer": "两者都适合，但它在理解旧项目和连续修改场景里会更有价值。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "cursor",
+        "github-copilot",
+        "tongyi-lingma"
+      ],
+      "categorySlug": "ai-code",
+      "tags": [
+        {
+          "name": "对话式编程",
+          "slug": "conversational-coding"
+        },
+        {
+          "name": "项目理解",
+          "slug": "project-understanding"
+        },
+        {
+          "name": "连续改动",
+          "slug": "iterative-editing"
+        }
+      ],
+      "websiteUrl": "https://windsurf.com/",
+      "recommendationWeight": 92,
+      "monthlyVisits": "73k",
+      "imageLabel": "WINDSURF",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=WINDSURF%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=WINDSURF%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=WINDSURF%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=WINDSURF%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "tongyi-lingma",
+      "title": "通义灵码",
+      "tagline": "适合中文开发团队与国内工程环境的 AI 编程助手",
+      "excerpt": "通义灵码更适合中文开发者在 IDE 中获得补全、解释和代码辅助。",
+      "description": [
+        "通义灵码是面向开发者的 AI 编程助手，适合中文团队在日常开发中做补全、解释和常见代码生成。",
+        "它适合企业开发者、全栈工程师和对本地化服务生态有要求的团队。",
+        "如果你更希望 AI 能融入中文开发环境和国内工作流，通义灵码会比纯国际化产品更贴近使用习惯。"
+      ],
+      "targetUsers": [
+        "中文开发团队",
+        "全栈工程师",
+        "企业开发者",
+        "独立开发者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "中文开发辅助",
+          "description": "更适合中文注释、需求描述和代码解释场景。",
+          "value": "减少语言切换成本。",
+          "scenario": "适合日常业务开发和团队协作。"
+        },
+        {
+          "title": "IDE 补全与建议",
+          "description": "在编码过程中提供实时建议和片段生成。",
+          "value": "提高高频开发动作效率。",
+          "scenario": "适合接口、工具函数和样板代码编写。"
+        },
+        {
+          "title": "本地化接入友好",
+          "description": "更适合国内团队按现有环境快速试用。",
+          "value": "降低接入与沟通门槛。",
+          "scenario": "适合企业内部开发流程。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "日常编码",
+          "description": "生成接口封装、业务逻辑和重复性样板代码。"
+        },
+        {
+          "title": "代码理解",
+          "description": "解释旧模块逻辑并辅助新人快速上手。"
+        },
+        {
+          "title": "问题排查",
+          "description": "围绕报错、类型和逻辑问题给出修复方向。"
+        }
+      ],
+      "pros": [
+        "中文开发友好",
+        "接入门槛低",
+        "适合国内团队"
+      ],
+      "cons": [
+        "复杂工程改动仍需审查",
+        "最终质量依赖开发者判断",
+        "不同 IDE 能力覆盖需实测"
+      ],
+      "pricingText": "更适合中文团队把 AI 引入日常开发流程，企业或高频使用可结合官方方案评估。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "VS Code",
+        "JetBrains"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "通义灵码适合什么团队？",
+          "answer": "更适合中文开发团队和对本地化服务生态有要求的企业环境。"
+        },
+        {
+          "question": "通义灵码适合新手吗？",
+          "answer": "适合，尤其是在理解代码和补全日常逻辑方面对新手比较友好。"
+        },
+        {
+          "question": "通义灵码能完全替代开发者吗？",
+          "answer": "不能。它更适合做提效助手，最终设计、review 和测试仍要由开发者完成。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "cursor",
+        "github-copilot",
+        "doubao"
+      ],
+      "categorySlug": "ai-code",
+      "tags": [
+        {
+          "name": "中文编程",
+          "slug": "chinese-coding"
+        },
+        {
+          "name": "IDE 补全",
+          "slug": "ide-completion"
+        },
+        {
+          "name": "企业开发",
+          "slug": "enterprise-dev"
+        }
+      ],
+      "websiteUrl": "https://lingma.aliyun.com/",
+      "recommendationWeight": 89,
+      "monthlyVisits": "61k",
+      "imageLabel": "LINGMA",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=LINGMA%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=LINGMA%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=LINGMA%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=LINGMA%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "perplexity",
+      "title": "Perplexity",
+      "tagline": "适合搜索资料、提炼观点和快速做研究的 AI 工具",
+      "excerpt": "Perplexity 更适合带引用地查资料、做研究和快速梳理主题。",
+      "description": [
+        "Perplexity 是偏搜索型的 AI 工具，更强调从网页和公开资料中检索答案并组织结果。",
+        "它更适合研究人员、内容团队、学生和需要快速查找可靠信息的人。",
+        "如果你的主要需求是查资料、找出处、快速扫清一个主题，它通常比普通聊天机器人更适合。"
+      ],
+      "targetUsers": [
+        "学生",
+        "研究者",
+        "分析师",
+        "内容团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "搜索式问答",
+          "description": "结合检索结果回答问题，并尽量给出来源。",
+          "value": "更适合对来源和时效有要求的任务。",
+          "scenario": "适合查行业信息、找背景资料和做专题研究。"
+        },
+        {
+          "title": "主题整理",
+          "description": "可把一个主题拆成多个关键点快速梳理。",
+          "value": "让研究过程更高效，先看全局再深入。",
+          "scenario": "适合做调研、选题和资料准备。"
+        },
+        {
+          "title": "资料对比",
+          "description": "帮助用户快速比较多个观点和来源。",
+          "value": "减少手动翻页整理的时间成本。",
+          "scenario": "适合竞品研究、学术资料和信息归纳。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "行业调研",
+          "description": "快速扫一遍行业现状、重点玩家和最新变化。"
+        },
+        {
+          "title": "论文与资料阅读",
+          "description": "先看综述与引用，再决定深入哪些部分。"
+        },
+        {
+          "title": "内容选题",
+          "description": "帮助内容团队快速判断选题是否有空间。"
+        }
+      ],
+      "pros": [
+        "检索导向明确",
+        "适合研究场景",
+        "查资料效率高"
+      ],
+      "cons": [
+        "引用仍需人工复核",
+        "复杂结论不能完全自动采信",
+        "对深度专业分析仍有边界"
+      ],
+      "pricingText": "提供可用免费入口，高级模型与更多能力通常对应付费计划。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web",
+        "移动端"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Perplexity 适合做学术研究吗？",
+          "answer": "适合作为起点工具，用来找资料和扫清背景，但正式引用仍需人工确认。"
+        },
+        {
+          "question": "它和 Claude 有什么差别？",
+          "answer": "Perplexity 更偏搜索与资料获取，Claude 更偏长文本理解和结构化输出。"
+        },
+        {
+          "question": "适合中文用户吗？",
+          "answer": "适合，但不同主题下的中文资料质量仍取决于公开网页来源。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "claude",
+        "notion-ai"
+      ],
+      "categorySlug": "ai-research",
+      "tags": [
+        {
+          "name": "知识搜索",
+          "slug": "knowledge-search"
+        },
+        {
+          "name": "论文总结",
+          "slug": "paper-summary"
+        },
+        {
+          "name": "资料整理",
+          "slug": "research-organizing"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuDcD46z2Lm7gI61Sxy1RaQhQR9OzhcmjqmHVuXKyqfW08yV5xftcX_5uaF2uoSwgx7Ou2LvT2bogF-zyFW_ZHs0vE1t5jL1k_ULhnQp9hlmfVJf8f1mQiS0UqKhrY2kpnCj896S8E_7drr4SgEyFo3i-hul7hye0Le2yoaNQ1YrFxa81LMkfiM7iUzl0zzDXfImvg6Jsjgn9lBTdAUtXmLMRdAbtBc_2wkPQX-I65P9W639SoPmls7o64JuePXtOQdBTi1a4m4Ph5s",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuDcD46z2Lm7gI61Sxy1RaQhQR9OzhcmjqmHVuXKyqfW08yV5xftcX_5uaF2uoSwgx7Ou2LvT2bogF-zyFW_ZHs0vE1t5jL1k_ULhnQp9hlmfVJf8f1mQiS0UqKhrY2kpnCj896S8E_7drr4SgEyFo3i-hul7hye0Le2yoaNQ1YrFxa81LMkfiM7iUzl0zzDXfImvg6Jsjgn9lBTdAUtXmLMRdAbtBc_2wkPQX-I65P9W639SoPmls7o64JuePXtOQdBTi1a4m4Ph5s",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuDcD46z2Lm7gI61Sxy1RaQhQR9OzhcmjqmHVuXKyqfW08yV5xftcX_5uaF2uoSwgx7Ou2LvT2bogF-zyFW_ZHs0vE1t5jL1k_ULhnQp9hlmfVJf8f1mQiS0UqKhrY2kpnCj896S8E_7drr4SgEyFo3i-hul7hye0Le2yoaNQ1YrFxa81LMkfiM7iUzl0zzDXfImvg6Jsjgn9lBTdAUtXmLMRdAbtBc_2wkPQX-I65P9W639SoPmls7o64JuePXtOQdBTi1a4m4Ph5s",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBnDZi1SReIsxNkvEgqSnp0U2gdpig6yt2PizUj7ibrEL053q9HpWP2c-FIpFs-lAHoQGzofPR2wj6DJsSbJ7IjFfna90VrCop2UBdXQNt_SSq_O0Cpx0KpqNKLEJNHtkgwGjNddOwI9NL1qkX4NtNcxff1ZfpbmYiHhgBdsgnxShxX13a3Q7FofsieCxwyl8jpoBbx6jQ8TfXinrre-fBmbrfTdBHUhwhok-WPTuutmEwOMU-PONJzOiiHSe18GbMOml5mK_Kq7N4"
+      ],
+      "websiteUrl": "https://www.perplexity.ai",
+      "recommendationWeight": 94,
+      "monthlyVisits": "75.9k",
+      "createdAt": "2026-04-08",
+      "updatedAt": "2026-04-16"
+    },
+    {
+      "slug": "metaso",
+      "title": "秘塔 AI 搜索",
+      "tagline": "适合中文资料检索、网页总结与研究提纲整理的 AI 搜索工具",
+      "excerpt": "秘塔 AI 搜索更适合中文用户做资料查找、网页整理和问题拆解。",
+      "description": [
+        "秘塔 AI 搜索是偏中文研究场景的工具，适合围绕一个问题快速检索资料、查看摘要和整理线索。",
+        "它适合学生、研究者、编辑和需要处理中文互联网信息的团队。",
+        "如果你的调研工作高度依赖中文网页和资料整理，秘塔 AI 搜索会更贴近本地化使用习惯。"
+      ],
+      "targetUsers": [
+        "学生",
+        "编辑",
+        "研究者",
+        "咨询顾问"
+      ],
+      "coreFeatures": [
+        {
+          "title": "中文检索友好",
+          "description": "更适合围绕中文问题进行资料查找和整理。",
+          "value": "减少信息筛选时间。",
+          "scenario": "适合政策、行业和公开资料收集。"
+        },
+        {
+          "title": "网页内容总结",
+          "description": "可以快速提炼网页中的重点信息。",
+          "value": "提升浏览大量页面时的效率。",
+          "scenario": "适合选题、调研和资料阅读。"
+        },
+        {
+          "title": "问题拆解",
+          "description": "有助于把大问题拆成更具体的研究方向。",
+          "value": "让调研更有路径感。",
+          "scenario": "适合写报告前的框架搭建。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "中文调研",
+          "description": "查找行业资料、公司信息和公开报道。"
+        },
+        {
+          "title": "网页摘录",
+          "description": "快速提炼长网页和资料页的重点。"
+        },
+        {
+          "title": "研究提纲",
+          "description": "为报告和文章搭建初步分析框架。"
+        }
+      ],
+      "pros": [
+        "中文检索顺手",
+        "网页总结效率高",
+        "问题拆解友好"
+      ],
+      "cons": [
+        "结果仍需查证",
+        "深度学术场景要结合原文",
+        "不同来源的权威性需要人工判断"
+      ],
+      "pricingText": "适合中文资料研究和高频搜索场景，更多配额和高级能力以官方更新为准。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "秘塔 AI 搜索适合什么人？",
+          "answer": "更适合学生、编辑、研究人员和需要高频做中文资料检索的用户。"
+        },
+        {
+          "question": "秘塔 AI 搜索可以替代普通搜索吗？",
+          "answer": "可以提升整理效率，但重要结论仍建议回看原始页面和官方来源。"
+        },
+        {
+          "question": "秘塔 AI 搜索适合写报告吗？",
+          "answer": "适合前期搭框架和整理资料，但正式报告仍需要人工判断与补充。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "perplexity",
+        "genspark",
+        "tiangong-search"
+      ],
+      "categorySlug": "ai-research",
+      "tags": [
+        {
+          "name": "中文搜索",
+          "slug": "chinese-search"
+        },
+        {
+          "name": "网页总结",
+          "slug": "web-summary"
+        },
+        {
+          "name": "资料整理",
+          "slug": "research-organizing"
+        }
+      ],
+      "websiteUrl": "https://metaso.cn/",
+      "recommendationWeight": 90,
+      "monthlyVisits": "72k",
+      "imageLabel": "METASO",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=METASO%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=METASO%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=METASO%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=METASO%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "genspark",
+      "title": "Genspark",
+      "tagline": "适合主题研究、信息整合与多来源整理的 AI 研究工具",
+      "excerpt": "Genspark 更适合围绕一个主题快速组织资料、整理观点和输出研究框架。",
+      "description": [
+        "Genspark 是偏研究与信息整合的 AI 工具，适合围绕一个问题快速汇总资料并生成结构化结果。",
+        "它适合分析师、研究型岗位和需要做选题调研的内容团队。",
+        "如果你的诉求是快速理解一个主题，而不是只搜到零散页面，Genspark 的整理能力更有价值。"
+      ],
+      "targetUsers": [
+        "研究人员",
+        "分析师",
+        "内容策划",
+        "咨询顾问"
+      ],
+      "coreFeatures": [
+        {
+          "title": "主题式整理",
+          "description": "围绕一个问题聚合信息而不是只给单个链接。",
+          "value": "让研究起步更快。",
+          "scenario": "适合选题调研和竞品了解。"
+        },
+        {
+          "title": "结构化输出",
+          "description": "更适合生成研究框架和重点摘要。",
+          "value": "减少手工搭框架的成本。",
+          "scenario": "适合做分析备忘和前期资料包。"
+        },
+        {
+          "title": "多来源整合",
+          "description": "适合把分散信息整理成可阅读结果。",
+          "value": "缩短从检索到理解的路径。",
+          "scenario": "适合新主题入门和竞品调研。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "主题调研",
+          "description": "快速了解一个新领域的核心观点和参与者。"
+        },
+        {
+          "title": "竞品分析",
+          "description": "整理产品、功能与定位信息形成初版框架。"
+        },
+        {
+          "title": "内容选题",
+          "description": "为专题文章和行业观察准备基础资料。"
+        }
+      ],
+      "pros": [
+        "适合主题研究",
+        "结果结构清晰",
+        "信息整合效率高"
+      ],
+      "cons": [
+        "结论仍需回源核验",
+        "新兴主题稳定性要观察",
+        "对专业深挖仍需人工补充"
+      ],
+      "pricingText": "适合高频研究和资料整理场景，更多高级能力可按官方计划评估。",
+      "pricingModel": "免费 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Genspark 适合什么任务？",
+          "answer": "更适合主题研究、信息整合和前期调研整理。"
+        },
+        {
+          "question": "Genspark 和搜索引擎有什么区别？",
+          "answer": "它更强调围绕主题组织信息，而不是只返回一组链接。"
+        },
+        {
+          "question": "Genspark 的结果能直接引用吗？",
+          "answer": "不建议直接引用，重要内容仍需要回到原始来源核验。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "perplexity",
+        "metaso",
+        "tiangong-search"
+      ],
+      "categorySlug": "ai-research",
+      "tags": [
+        {
+          "name": "主题研究",
+          "slug": "topic-research"
+        },
+        {
+          "name": "信息整合",
+          "slug": "information-synthesis"
+        },
+        {
+          "name": "竞品分析",
+          "slug": "competitive-analysis"
+        }
+      ],
+      "websiteUrl": "https://www.genspark.ai/",
+      "recommendationWeight": 88,
+      "monthlyVisits": "57k",
+      "imageLabel": "GENSPARK",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=GENSPARK%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=GENSPARK%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=GENSPARK%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=GENSPARK%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "tiangong-search",
+      "title": "天工 AI",
+      "tagline": "适合中文问答、资料查找与研究辅助的 AI 搜索助手",
+      "excerpt": "天工 AI 更适合中文用户把搜索、问答和研究辅助放在同一工具里完成。",
+      "description": [
+        "天工 AI 是偏中文问答与搜索辅助的工具，适合把检索、概括和连续提问放在同一流程里完成。",
+        "它适合学生、内容团队和分析岗位快速建立对一个问题的初步认知。",
+        "如果你希望先用中文问答打开思路，再继续搜资料和追问细节，天工 AI 的使用路径会更自然。"
+      ],
+      "targetUsers": [
+        "学生",
+        "内容团队",
+        "分析岗位",
+        "知识工作者"
+      ],
+      "coreFeatures": [
+        {
+          "title": "搜索与问答结合",
+          "description": "在查找资料的同时，支持继续追问和细化问题。",
+          "value": "让研究路径更连续。",
+          "scenario": "适合从陌生主题快速建立基础认知。"
+        },
+        {
+          "title": "中文研究辅助",
+          "description": "更适合中文语境下的资料查找和摘要提炼。",
+          "value": "降低理解成本。",
+          "scenario": "适合写文章、做汇报和知识整理。"
+        },
+        {
+          "title": "入门门槛低",
+          "description": "适合作为大众用户接触 AI 搜索的入口。",
+          "value": "更容易形成搜索习惯。",
+          "scenario": "适合日常查资料和学习辅助。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "学习辅助",
+          "description": "快速理解陌生概念并整理核心资料。"
+        },
+        {
+          "title": "写作前研究",
+          "description": "为文章、方案和汇报做前期资料准备。"
+        },
+        {
+          "title": "日常查找",
+          "description": "用问答式方式处理日常知识和信息问题。"
+        }
+      ],
+      "pros": [
+        "中文场景友好",
+        "搜索问答一体化",
+        "适合入门用户"
+      ],
+      "cons": [
+        "严肃研究仍需回源",
+        "复杂专业主题要交叉验证",
+        "结果深度依赖具体问题质量"
+      ],
+      "pricingText": "适合中文知识工作和学习场景，高频使用可结合后续官方策略评估。",
+      "pricingModel": "免费",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "天工 AI 适合做什么？",
+          "answer": "适合中文问答、资料查找和轻研究场景的日常使用。"
+        },
+        {
+          "question": "天工 AI 能用于正式研究吗？",
+          "answer": "可以作为前期入口，但正式研究仍应回到原始资料与权威来源。"
+        },
+        {
+          "question": "天工 AI 和秘塔 AI 搜索怎么选？",
+          "answer": "如果更看重一体化问答入口可先试天工；偏中文网页整理可再看秘塔。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "metaso",
+        "perplexity",
+        "kimi"
+      ],
+      "categorySlug": "ai-research",
+      "tags": [
+        {
+          "name": "研究辅助",
+          "slug": "research-assistant"
+        },
+        {
+          "name": "中文问答",
+          "slug": "chinese-qa"
+        },
+        {
+          "name": "学习工具",
+          "slug": "learning-tool"
+        }
+      ],
+      "websiteUrl": "https://www.tiangong.cn/",
+      "recommendationWeight": 84,
+      "monthlyVisits": "49k",
+      "imageLabel": "TIANGONG",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=TIANGONG%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=TIANGONG%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=TIANGONG%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=TIANGONG%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "suno",
+      "title": "Suno",
+      "tagline": "适合生成音乐 Demo、歌曲样本和内容配乐的 AI 音频工具",
+      "excerpt": "Suno 更适合快速做旋律尝试、内容配乐和音乐灵感验证。",
+      "description": [
+        "Suno 是面向音乐生成的 AI 工具，适合从文字描述出发快速得到完整歌曲或音乐片段。",
+        "它更适合短视频创作者、音乐爱好者、品牌内容团队和想快速验证音乐创意的人。",
+        "如果你的需求是做配乐草案、旋律灵感或风格样本，它会比传统 DAW 从零开始更快。"
+      ],
+      "targetUsers": [
+        "短视频团队",
+        "音乐创作者",
+        "品牌内容团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "文本生成歌曲",
+          "description": "从提示词快速生成旋律、编曲和人声样本。",
+          "value": "让非专业音乐人也能快速拿到可听的草稿。",
+          "scenario": "适合做 BGM、demo 和创意验证。"
+        },
+        {
+          "title": "风格尝试",
+          "description": "可快速切换不同音乐风格和情绪方向。",
+          "value": "降低音乐方向探索的门槛。",
+          "scenario": "适合短视频、广告和播客片头创作。"
+        },
+        {
+          "title": "出样速度快",
+          "description": "从想法到可播放样本的周期更短。",
+          "value": "节约早期试错时间。",
+          "scenario": "适合需要高频试音和找感觉的场景。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "短视频配乐",
+          "description": "先出一版情绪音乐，再决定是否精修。"
+        },
+        {
+          "title": "音乐灵感",
+          "description": "当作旋律和风格的起点工具来使用。"
+        },
+        {
+          "title": "品牌内容",
+          "description": "快速做活动主题曲或情绪样本。"
+        }
+      ],
+      "pros": [
+        "生成速度快",
+        "创作门槛低",
+        "适合灵感验证"
+      ],
+      "cons": [
+        "版权使用前要谨慎确认",
+        "可控性不如专业音乐制作流程",
+        "不一定适合最终高要求成品"
+      ],
+      "pricingText": "通常提供基础试用，高频创作和更多额度需要付费计划。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文为主"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Suno 适合专业音乐人吗？",
+          "answer": "适合做灵感验证和样本探索，但成品制作仍需专业流程把控。"
+        },
+        {
+          "question": "它适合做短视频 BGM 吗？",
+          "answer": "适合，尤其适合先快速找到情绪和风格方向。"
+        },
+        {
+          "question": "是否要关注版权问题？",
+          "answer": "要，任何对外使用前都应确认平台规则和授权边界。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "sora",
+        "midjourney-v6"
+      ],
+      "categorySlug": "ai-audio",
+      "tags": [
+        {
+          "name": "音乐生成",
+          "slug": "music-generation"
+        },
+        {
+          "name": "视频配乐",
+          "slug": "video-bgm"
+        },
+        {
+          "name": "创意灵感",
+          "slug": "creative-idea"
+        }
+      ],
+      "coverImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCWQLmdhbunRRwgRvq64v_hc2TpSy3YPrqtRL479BMx2Vz5N7f5FDjtIx3LHmGAhb-8N-xV0jidmYw9Zak8AJj1mS-Reahx5CNTqGGXLJKK_A2gRVE71xbZ4iTfBoN3Xel0g-5TFCpgQn1k_rFN1UcDrN8mLxhHaSsxE2gLSP0l5E88AzxK48Whnz5jp-6bQeOcHD_GthIQMjr7uNZ--DN6riscwGH5Q-sLXcMOlnwfrZJF4DX6PdctqDDXrYfdvoo8CMMJUu3_zsU",
+      "logoImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCWQLmdhbunRRwgRvq64v_hc2TpSy3YPrqtRL479BMx2Vz5N7f5FDjtIx3LHmGAhb-8N-xV0jidmYw9Zak8AJj1mS-Reahx5CNTqGGXLJKK_A2gRVE71xbZ4iTfBoN3Xel0g-5TFCpgQn1k_rFN1UcDrN8mLxhHaSsxE2gLSP0l5E88AzxK48Whnz5jp-6bQeOcHD_GthIQMjr7uNZ--DN6riscwGH5Q-sLXcMOlnwfrZJF4DX6PdctqDDXrYfdvoo8CMMJUu3_zsU",
+      "screenshots": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuCWQLmdhbunRRwgRvq64v_hc2TpSy3YPrqtRL479BMx2Vz5N7f5FDjtIx3LHmGAhb-8N-xV0jidmYw9Zak8AJj1mS-Reahx5CNTqGGXLJKK_A2gRVE71xbZ4iTfBoN3Xel0g-5TFCpgQn1k_rFN1UcDrN8mLxhHaSsxE2gLSP0l5E88AzxK48Whnz5jp-6bQeOcHD_GthIQMjr7uNZ--DN6riscwGH5Q-sLXcMOlnwfrZJF4DX6PdctqDDXrYfdvoo8CMMJUu3_zsU",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuCh2xIB3j4S-_sJn_6MPJRDC4sf0cIv6oQgP6qKQQ7meNrm1EWbUqPdARQBB42nS0oxvJin5aj2tUPANDM8S_0U-pZ7Rilxp1GrhdiMYxyZnFwQHjtE2qH6B89uZs22VZd2Ry1QfUwjUKGtdiSXTOBdqQBfothSC6YVOboF-jVEYLgTeW1oRMhpdsekASAgG_qZC2aHV6y_zKUhiMpz4jPAS22GRrIBlJZxzyH7WbezqtuwEZc90Z3puO8YPcpP5QxnjcDoFcq0HgI"
+      ],
+      "websiteUrl": "https://suno.com",
+      "recommendationWeight": 92,
+      "monthlyVisits": "121.0k",
+      "createdAt": "2026-04-06",
+      "updatedAt": "2026-04-16"
+    },
+    {
+      "slug": "elevenlabs",
+      "title": "ElevenLabs",
+      "tagline": "适合 AI 配音、语音克隆和多语言音频制作的工具",
+      "excerpt": "ElevenLabs 更适合做高质量 AI 配音、旁白和多语言语音内容。",
+      "description": [
+        "ElevenLabs 是偏语音生成与配音场景的 AI 工具，适合输出旁白、解说和多语言声音资产。",
+        "它适合播客、视频团队、教育内容和需要稳定配音流程的品牌方。",
+        "如果你的重点是声音表现而不是纯音乐生成，ElevenLabs 的实用性会更强。"
+      ],
+      "targetUsers": [
+        "视频团队",
+        "播客团队",
+        "教育内容方",
+        "出海团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "高质量配音",
+          "description": "适合生成更接近成品感的旁白和解说音频。",
+          "value": "减少真人录音的准备成本。",
+          "scenario": "适合视频解说、课程录制和品牌旁白。"
+        },
+        {
+          "title": "多语言语音",
+          "description": "适合跨语种内容扩展和本地化音频生产。",
+          "value": "提升国际化内容效率。",
+          "scenario": "适合出海内容和多地区传播。"
+        },
+        {
+          "title": "声音资产管理",
+          "description": "更适合持续管理风格一致的声音素材。",
+          "value": "帮助品牌沉淀稳定听觉风格。",
+          "scenario": "适合系列节目和长期栏目。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "视频旁白",
+          "description": "为教程、广告和内容视频生成高质量解说。"
+        },
+        {
+          "title": "播客包装",
+          "description": "制作片头、转场和节目说明音频。"
+        },
+        {
+          "title": "国际化配音",
+          "description": "为多语言版本内容快速生成语音。"
+        }
+      ],
+      "pros": [
+        "配音质量高",
+        "多语言场景友好",
+        "适合品牌化声音资产"
+      ],
+      "cons": [
+        "版权与声音使用要谨慎",
+        "音乐生成不是强项",
+        "重度使用成本较高"
+      ],
+      "pricingText": "适合高质量配音和语音内容生产，商用和高频场景通常需要订阅方案。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "中文",
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "ElevenLabs 更适合什么内容？",
+          "answer": "更适合视频旁白、播客、课程和多语言配音类内容。"
+        },
+        {
+          "question": "ElevenLabs 是做音乐还是做配音？",
+          "answer": "它更偏语音和配音场景，而不是歌曲生成。"
+        },
+        {
+          "question": "ElevenLabs 适合中文配音吗？",
+          "answer": "适合做中文音频内容，但正式商用前仍建议做听感和条款确认。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "murf",
+        "suno",
+        "udio"
+      ],
+      "categorySlug": "ai-audio",
+      "tags": [
+        {
+          "name": "AI 配音",
+          "slug": "ai-voiceover"
+        },
+        {
+          "name": "语音生成",
+          "slug": "speech-generation"
+        },
+        {
+          "name": "多语言音频",
+          "slug": "multilingual-audio"
+        }
+      ],
+      "websiteUrl": "https://elevenlabs.io/",
+      "recommendationWeight": 91,
+      "monthlyVisits": "83k",
+      "imageLabel": "ELEVENLABS",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=ELEVENLABS%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=ELEVENLABS%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=ELEVENLABS%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=ELEVENLABS%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "udio",
+      "title": "Udio",
+      "tagline": "适合音乐创意草稿、旋律实验和歌曲片段生成的 AI 音乐工具",
+      "excerpt": "Udio 更适合快速尝试旋律、风格和歌曲段落的创作方向。",
+      "description": [
+        "Udio 是面向音乐生成场景的 AI 工具，适合围绕风格、旋律和段落快速试歌。",
+        "它适合音乐创作者、短视频团队和需要背景音乐灵感的内容团队。",
+        "如果你的需求是先快速确定歌曲方向，再继续细化编曲或人声内容，Udio 的试错效率会比较高。"
+      ],
+      "targetUsers": [
+        "音乐创作者",
+        "短视频团队",
+        "内容品牌",
+        "播客团队"
+      ],
+      "coreFeatures": [
+        {
+          "title": "旋律试验",
+          "description": "适合快速尝试不同风格和旋律方向。",
+          "value": "加快歌曲概念验证。",
+          "scenario": "适合灵感期和 demo 阶段。"
+        },
+        {
+          "title": "歌曲片段生成",
+          "description": "更适合做短段落和可讨论的音乐样稿。",
+          "value": "帮助创作者更快确定方向。",
+          "scenario": "适合短视频 BGM 和内容配乐。"
+        },
+        {
+          "title": "风格探索",
+          "description": "便于比较不同情绪和节奏带来的听感差异。",
+          "value": "降低音乐创意试错成本。",
+          "scenario": "适合内容品牌和独立音乐创作。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "歌曲灵感",
+          "description": "快速试验副歌、段落和氛围方向。"
+        },
+        {
+          "title": "短视频配乐",
+          "description": "生成适合内容场景的背景音乐样稿。"
+        },
+        {
+          "title": "播客包装",
+          "description": "尝试片头、转场和轻量品牌音乐。"
+        }
+      ],
+      "pros": [
+        "音乐试错快",
+        "适合片段创作",
+        "风格探索灵活"
+      ],
+      "cons": [
+        "最终版权与商用要确认",
+        "复杂编曲仍需人工制作",
+        "高阶输出依赖订阅与调试"
+      ],
+      "pricingText": "适合音乐灵感与内容配乐场景，持续创作通常需要更高配额或订阅。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Udio 适合什么类型的创作？",
+          "answer": "更适合歌曲灵感、短视频配乐和片段式音乐样稿生成。"
+        },
+        {
+          "question": "Udio 能直接商用吗？",
+          "answer": "具体商用边界要以官方条款为准，正式发布前建议再次确认。"
+        },
+        {
+          "question": "Udio 和 Suno 怎么选？",
+          "answer": "两者都适合做音乐生成，实际选择更适合结合你偏好的风格和工作流来试用。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "suno",
+        "elevenlabs",
+        "murf"
+      ],
+      "categorySlug": "ai-audio",
+      "tags": [
+        {
+          "name": "音乐生成",
+          "slug": "music-generation"
+        },
+        {
+          "name": "配乐制作",
+          "slug": "bgm-creation"
+        },
+        {
+          "name": "歌曲草稿",
+          "slug": "song-draft"
+        }
+      ],
+      "websiteUrl": "https://www.udio.com/",
+      "recommendationWeight": 88,
+      "monthlyVisits": "65k",
+      "imageLabel": "UDIO",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=UDIO%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=UDIO%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=UDIO%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=UDIO%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    },
+    {
+      "slug": "murf",
+      "title": "Murf",
+      "tagline": "适合企业配音、课程旁白和商业演示语音制作",
+      "excerpt": "Murf 更适合企业内容、课程和演示场景中的稳定配音需求。",
+      "description": [
+        "Murf 是偏商业语音内容的 AI 配音工具，适合企业培训、课程解说和演示视频配音。",
+        "它更适合需要稳定、清晰和可重复利用语音资产的团队，而不是追求音乐创作自由度的场景。",
+        "如果你的目标是快速给课件、演示或营销视频补齐专业旁白，Murf 会更贴近日常业务需求。"
+      ],
+      "targetUsers": [
+        "企业培训团队",
+        "教育内容团队",
+        "营销团队",
+        "商务演示用户"
+      ],
+      "coreFeatures": [
+        {
+          "title": "企业级配音",
+          "description": "适合课程、产品演示和培训内容的旁白制作。",
+          "value": "减少外包录音和反复沟通成本。",
+          "scenario": "适合企业内训和产品演示。"
+        },
+        {
+          "title": "清晰表达导向",
+          "description": "更适合注重可懂度和正式感的语音内容。",
+          "value": "提高内容交付稳定性。",
+          "scenario": "适合课程、说明视频和商务内容。"
+        },
+        {
+          "title": "批量内容处理",
+          "description": "适合高频生成多条旁白和说明音频。",
+          "value": "方便团队规模化输出。",
+          "scenario": "适合多课件、多语言和系列内容生产。"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "企业培训",
+          "description": "为培训视频和课件生成正式旁白。"
+        },
+        {
+          "title": "产品演示",
+          "description": "制作产品介绍、功能说明和上线视频配音。"
+        },
+        {
+          "title": "教育内容",
+          "description": "为课程和知识视频快速补足语音层。"
+        }
+      ],
+      "pros": [
+        "适合企业与教育场景",
+        "旁白稳定",
+        "批量制作效率高"
+      ],
+      "cons": [
+        "音乐创作能力有限",
+        "创意声音表现不如专业配音",
+        "高频使用一般需订阅"
+      ],
+      "pricingText": "更适合商业与教育语音内容制作，团队化使用通常需要订阅和更高额度。",
+      "pricingModel": "试用 + 订阅",
+      "platforms": [
+        "Web"
+      ],
+      "languages": [
+        "英文"
+      ],
+      "needLogin": true,
+      "faqItems": [
+        {
+          "question": "Murf 适合什么团队？",
+          "answer": "更适合企业培训、教育内容和需要稳定配音流程的团队。"
+        },
+        {
+          "question": "Murf 能做创意声音吗？",
+          "answer": "可以辅助完成部分场景，但它更偏正式、清晰的商业旁白。"
+        },
+        {
+          "question": "Murf 和 ElevenLabs 怎么选？",
+          "answer": "偏企业培训和课程旁白可优先 Murf；偏更广泛语音创作与多语言可看 ElevenLabs。"
+        }
+      ],
+      "relatedToolSlugs": [
+        "elevenlabs",
+        "suno",
+        "gamma"
+      ],
+      "categorySlug": "ai-audio",
+      "tags": [
+        {
+          "name": "企业配音",
+          "slug": "enterprise-voice"
+        },
+        {
+          "name": "课程旁白",
+          "slug": "course-narration"
+        },
+        {
+          "name": "商务演示",
+          "slug": "business-voice"
+        }
+      ],
+      "websiteUrl": "https://murf.ai/",
+      "recommendationWeight": 84,
+      "monthlyVisits": "41k",
+      "imageLabel": "MURF",
+      "coverImage": "https://placehold.co/1600x900/08110a/7fee64/png?text=MURF%20Cover",
+      "logoImage": "https://placehold.co/640x640/102018/f4f7f4/png?text=MURF%20Logo",
+      "screenshots": [
+        "https://placehold.co/1600x900/0f1e15/dcefe1/png?text=MURF%20Workflow",
+        "https://placehold.co/1600x900/14261b/f4f7f4/png?text=MURF%20Detail"
+      ],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-04-17",
+      "isNew": true
+    }
+  ]
+}

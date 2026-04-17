@@ -1,0 +1,153 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tools",
+  "info": {
+    "singularName": "tool",
+    "pluralName": "tools",
+    "displayName": "Tool",
+    "description": "AI 工具详情页主内容模型"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "tagline": {
+      "type": "string",
+      "required": true
+    },
+    "excerpt": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "richtext",
+      "required": true
+    },
+    "official_url": {
+      "type": "string",
+      "required": true
+    },
+    "cover": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "screenshots": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "target_users": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-item"
+    },
+    "core_features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "tool.feature-item"
+    },
+    "use_cases": {
+      "type": "component",
+      "repeatable": true,
+      "component": "tool.use-case-item"
+    },
+    "pros": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-item"
+    },
+    "cons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-item"
+    },
+    "pricing_text": {
+      "type": "text"
+    },
+    "pricing_model": {
+      "type": "enumeration",
+      "enum": [
+        "free",
+        "freemium",
+        "free_trial",
+        "subscription",
+        "usage_based",
+        "application_only",
+        "custom"
+      ],
+      "default": "custom"
+    },
+    "platforms": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-item"
+    },
+    "languages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.text-item"
+    },
+    "need_login": {
+      "type": "boolean",
+      "default": true
+    },
+    "faq_items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "tool.faq-item"
+    },
+    "featured_score": {
+      "type": "integer",
+      "default": 0
+    },
+    "monthly_visits": {
+      "type": "string"
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "text"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "tools"
+    },
+    "tags": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::tag.tag",
+      "inversedBy": "tools"
+    },
+    "related_tools": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::tool.tool"
+    }
+  }
+}
